@@ -1,0 +1,1100 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:noNamespaceSchemaLocation="https://maven.apache.org/surefire/maven-surefire-plugin/xsd/surefire-test-report-3.0.xsd" version="3.0" name="com.fulfilment.application.monolith.warehouses.domain.usecases.ReplaceWarehouseUseCaseTest" time="0.313" tests="7" errors="0" skipped="0" failures="0">
+  <properties>
+    <property name="java.specification.version" value="17"/>
+    <property name="sun.cpu.isalist" value="amd64"/>
+    <property name="sun.jnu.encoding" value="Cp1252"/>
+    <property name="test.url" value="http://localhost:8081"/>
+    <property name="io.quarkus.security.http.test-if-basic-auth-implicitly-required" value="true"/>
+    <property name="java.class.path" value="C:\Users\azhar\Downloads\hackathon-java-assignment-20260330T034550Z-3-001\hackathon-java-assignment\hackathon-java-assignment\target\test-classes;C:\Users\azhar\Downloads\hackathon-java-assignment-20260330T034550Z-3-001\hackathon-java-assignment\hackathon-java-assignment\target\classes;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-hibernate-orm-panache\3.13.3\quarkus-hibernate-orm-panache-3.13.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-hibernate-orm\3.13.3\quarkus-hibernate-orm-3.13.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-agroal\3.13.3\quarkus-agroal-3.13.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-datasource\3.13.3\quarkus-datasource-3.13.3.jar;C:\Users\azhar\.m2\repository\io\agroal\agroal-api\2.4\agroal-api-2.4.jar;C:\Users\azhar\.m2\repository\io\agroal\agroal-narayana\2.4\agroal-narayana-2.4.jar;C:\Users\azhar\.m2\repository\org\jboss\jboss-transaction-spi\8.0.0.Final\jboss-transaction-spi-8.0.0.Final.jar;C:\Users\azhar\.m2\repository\io\agroal\agroal-pool\2.4\agroal-pool-2.4.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-narayana-jta\3.13.3\quarkus-narayana-jta-3.13.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-transaction-annotations\3.13.3\quarkus-transaction-annotations-3.13.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-datasource-common\3.13.3\quarkus-datasource-common-3.13.3.jar;C:\Users\azhar\.m2\repository\io\smallrye\smallrye-context-propagation-jta\2.1.2\smallrye-context-propagation-jta-2.1.2.jar;C:\Users\azhar\.m2\repository\io\smallrye\reactive\smallrye-reactive-converter-api\3.0.1\smallrye-reactive-converter-api-3.0.1.jar;C:\Users\azhar\.m2\repository\org\reactivestreams\reactive-streams\1.0.4\reactive-streams-1.0.4.jar;C:\Users\azhar\.m2\repository\io\smallrye\reactive\smallrye-reactive-converter-mutiny\3.0.1\smallrye-reactive-converter-mutiny-3.0.1.jar;C:\Users\azhar\.m2\repository\io\smallrye\reactive\mutiny-zero-flow-adapters\1.1.0\mutiny-zero-flow-adapters-1.1.0.jar;C:\Users\azhar\.m2\repository\org\jboss\narayana\jta\narayana-jta\7.0.2.Final\narayana-jta-7.0.2.Final.jar;C:\Users\azhar\.m2\repository\jakarta\resource\jakarta.resource-api\2.1.0\jakarta.resource-api-2.1.0.jar;C:\Users\azhar\.m2\repository\org\jboss\invocation\jboss-invocation\2.0.0.Final\jboss-invocation-2.0.0.Final.jar;C:\Users\azhar\.m2\repository\org\eclipse\microprofile\reactive-streams-operators\microprofile-reactive-streams-operators-api\3.0\microprofile-reactive-streams-operators-api-3.0.jar;C:\Users\azhar\.m2\repository\org\jboss\narayana\jts\narayana-jts-integration\7.0.2.Final\narayana-jts-integration-7.0.2.Final.jar;C:\Users\azhar\.m2\repository\org\hibernate\orm\hibernate-core\6.5.2.Final\hibernate-core-6.5.2.Final.jar;C:\Users\azhar\.m2\repository\com\fasterxml\classmate\1.7.0\classmate-1.7.0.jar;C:\Users\azhar\.m2\repository\org\antlr\antlr4-runtime\4.13.0\antlr4-runtime-4.13.0.jar;C:\Users\azhar\.m2\repository\net\bytebuddy\byte-buddy\1.14.15\byte-buddy-1.14.15.jar;C:\Users\azhar\.m2\repository\org\hibernate\common\hibernate-commons-annotations\6.0.6.Final\hibernate-commons-annotations-6.0.6.Final.jar;C:\Users\azhar\.m2\repository\org\hibernate\orm\hibernate-graalvm\6.5.2.Final\hibernate-graalvm-6.5.2.Final.jar;C:\Users\azhar\.m2\repository\org\glassfish\jaxb\jaxb-runtime\4.0.5\jaxb-runtime-4.0.5.jar;C:\Users\azhar\.m2\repository\org\glassfish\jaxb\jaxb-core\4.0.5\jaxb-core-4.0.5.jar;C:\Users\azhar\.m2\repository\org\eclipse\angus\angus-activation\2.0.2\angus-activation-2.0.2.jar;C:\Users\azhar\.m2\repository\org\glassfish\jaxb\txw2\4.0.5\txw2-4.0.5.jar;C:\Users\azhar\.m2\repository\com\sun\istack\istack-commons-runtime\4.1.2\istack-commons-runtime-4.1.2.jar;C:\Users\azhar\.m2\repository\jakarta\xml\bind\jakarta.xml.bind-api\4.0.2\jakarta.xml.bind-api-4.0.2.jar;C:\Users\azhar\.m2\repository\jakarta\activation\jakarta.activation-api\2.1.3\jakarta.activation-api-2.1.3.jar;C:\Users\azhar\.m2\repository\jakarta\persistence\jakarta.persistence-api\3.1.0\jakarta.persistence-api-3.1.0.jar;C:\Users\azhar\.m2\repository\jakarta\transaction\jakarta.transaction-api\2.0.1\jakarta.transaction-api-2.0.1.jar;C:\Users\azhar\.m2\repository\org\hibernate\quarkus-local-cache\0.3.0\quarkus-local-cache-0.3.0.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-caffeine\3.13.3\quarkus-caffeine-3.13.3.jar;C:\Users\azhar\.m2\repository\com\github\ben-manes\caffeine\caffeine\3.1.5\caffeine-3.1.5.jar;C:\Users\azhar\.m2\repository\com\google\errorprone\error_prone_annotations\2.29.0\error_prone_annotations-2.29.0.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-hibernate-orm-panache-common\3.13.3\quarkus-hibernate-orm-panache-common-3.13.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-panache-hibernate-common\3.13.3\quarkus-panache-hibernate-common-3.13.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-arc\3.13.3\quarkus-arc-3.13.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\arc\arc\3.13.3\arc-3.13.3.jar;C:\Users\azhar\.m2\repository\org\eclipse\microprofile\context-propagation\microprofile-context-propagation-api\1.3\microprofile-context-propagation-api-1.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-panache-common\3.13.3\quarkus-panache-common-3.13.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-rest-jackson\3.13.3\quarkus-rest-jackson-3.13.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-rest\3.13.3\quarkus-rest-3.13.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-rest-common\3.13.3\quarkus-rest-common-3.13.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\resteasy\reactive\resteasy-reactive-common\3.13.3\resteasy-reactive-common-3.13.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\resteasy\reactive\resteasy-reactive-common-types\3.13.3\resteasy-reactive-common-types-3.13.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\resteasy\reactive\resteasy-reactive-vertx\3.13.3\resteasy-reactive-vertx-3.13.3.jar;C:\Users\azhar\.m2\repository\io\smallrye\reactive\smallrye-mutiny-vertx-core\3.14.0\smallrye-mutiny-vertx-core-3.14.0.jar;C:\Users\azhar\.m2\repository\io\smallrye\reactive\smallrye-mutiny-vertx-runtime\3.14.0\smallrye-mutiny-vertx-runtime-3.14.0.jar;C:\Users\azhar\.m2\repository\io\smallrye\reactive\vertx-mutiny-generator\3.14.0\vertx-mutiny-generator-3.14.0.jar;C:\Users\azhar\.m2\repository\io\vertx\vertx-codegen\4.5.9\vertx-codegen-4.5.9.jar;C:\Users\azhar\.m2\repository\io\quarkus\resteasy\reactive\resteasy-reactive\3.13.3\resteasy-reactive-3.13.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\vertx\utils\quarkus-vertx-utils\3.13.3\quarkus-vertx-utils-3.13.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-jsonp\3.13.3\quarkus-jsonp-3.13.3.jar;C:\Users\azhar\.m2\repository\org\eclipse\parsson\parsson\1.1.7\parsson-1.1.7.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-virtual-threads\3.13.3\quarkus-virtual-threads-3.13.3.jar;C:\Users\azhar\.m2\repository\io\vertx\vertx-core\4.5.9\vertx-core-4.5.9.jar;C:\Users\azhar\.m2\repository\io\netty\netty-common\4.1.111.Final\netty-common-4.1.111.Final.jar;C:\Users\azhar\.m2\repository\io\netty\netty-buffer\4.1.111.Final\netty-buffer-4.1.111.Final.jar;C:\Users\azhar\.m2\repository\io\netty\netty-transport\4.1.111.Final\netty-transport-4.1.111.Final.jar;C:\Users\azhar\.m2\repository\io\netty\netty-handler\4.1.111.Final\netty-handler-4.1.111.Final.jar;C:\Users\azhar\.m2\repository\io\netty\netty-transport-native-unix-common\4.1.111.Final\netty-transport-native-unix-common-4.1.111.Final.jar;C:\Users\azhar\.m2\repository\io\netty\netty-handler-proxy\4.1.111.Final\netty-handler-proxy-4.1.111.Final.jar;C:\Users\azhar\.m2\repository\io\netty\netty-codec-socks\4.1.111.Final\netty-codec-socks-4.1.111.Final.jar;C:\Users\azhar\.m2\repository\io\netty\netty-codec-http\4.1.111.Final\netty-codec-http-4.1.111.Final.jar;C:\Users\azhar\.m2\repository\io\netty\netty-codec-http2\4.1.111.Final\netty-codec-http2-4.1.111.Final.jar;C:\Users\azhar\.m2\repository\io\netty\netty-resolver\4.1.111.Final\netty-resolver-4.1.111.Final.jar;C:\Users\azhar\.m2\repository\io\netty\netty-resolver-dns\4.1.111.Final\netty-resolver-dns-4.1.111.Final.jar;C:\Users\azhar\.m2\repository\io\netty\netty-codec-dns\4.1.111.Final\netty-codec-dns-4.1.111.Final.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-rest-jackson-common\3.13.3\quarkus-rest-jackson-common-3.13.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\resteasy\reactive\resteasy-reactive-jackson\3.13.3\resteasy-reactive-jackson-3.13.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-jackson\3.13.3\quarkus-jackson-3.13.3.jar;C:\Users\azhar\.m2\repository\com\fasterxml\jackson\datatype\jackson-datatype-jsr310\2.17.2\jackson-datatype-jsr310-2.17.2.jar;C:\Users\azhar\.m2\repository\com\fasterxml\jackson\datatype\jackson-datatype-jdk8\2.17.2\jackson-datatype-jdk8-2.17.2.jar;C:\Users\azhar\.m2\repository\com\fasterxml\jackson\module\jackson-module-parameter-names\2.17.2\jackson-module-parameter-names-2.17.2.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-jdbc-postgresql\3.13.3\quarkus-jdbc-postgresql-3.13.3.jar;C:\Users\azhar\.m2\repository\org\postgresql\postgresql\42.7.3\postgresql-42.7.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-junit5\3.13.3\quarkus-junit5-3.13.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-bootstrap-core\3.13.3\quarkus-bootstrap-core-3.13.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-classloader-commons\3.13.3\quarkus-classloader-commons-3.13.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-bootstrap-app-model\3.13.3\quarkus-bootstrap-app-model-3.13.3.jar;C:\Users\azhar\.m2\repository\io\smallrye\common\smallrye-common-io\2.5.0\smallrye-common-io-2.5.0.jar;C:\Users\azhar\.m2\repository\org\eclipse\sisu\org.eclipse.sisu.inject\0.9.0.M3\org.eclipse.sisu.inject-0.9.0.M3.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-test-common\3.13.3\quarkus-test-common-3.13.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-core-deployment\3.13.3\quarkus-core-deployment-3.13.3.jar;C:\Users\azhar\.m2\repository\org\aesh\readline\2.6\readline-2.6.jar;C:\Users\azhar\.m2\repository\org\fusesource\jansi\jansi\2.4.0\jansi-2.4.0.jar;C:\Users\azhar\.m2\repository\org\aesh\aesh\2.8.2\aesh-2.8.2.jar;C:\Users\azhar\.m2\repository\io\quarkus\gizmo\gizmo\1.8.0\gizmo-1.8.0.jar;C:\Users\azhar\.m2\repository\org\ow2\asm\asm-util\9.7\asm-util-9.7.jar;C:\Users\azhar\.m2\repository\org\ow2\asm\asm-analysis\9.7\asm-analysis-9.7.jar;C:\Users\azhar\.m2\repository\org\ow2\asm\asm\9.7\asm-9.7.jar;C:\Users\azhar\.m2\repository\org\ow2\asm\asm-commons\9.7\asm-commons-9.7.jar;C:\Users\azhar\.m2\repository\org\ow2\asm\asm-tree\9.7\asm-tree-9.7.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-hibernate-validator-spi\3.13.3\quarkus-hibernate-validator-spi-3.13.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-class-change-agent\3.13.3\quarkus-class-change-agent-3.13.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-devtools-utilities\3.13.3\quarkus-devtools-utilities-3.13.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-builder\3.13.3\quarkus-builder-3.13.3.jar;C:\Users\azhar\.m2\repository\org\graalvm\sdk\nativeimage\23.1.2\nativeimage-23.1.2.jar;C:\Users\azhar\.m2\repository\org\graalvm\sdk\word\23.1.2\word-23.1.2.jar;C:\Users\azhar\.m2\repository\org\junit\platform\junit-platform-launcher\1.10.3\junit-platform-launcher-1.10.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-bootstrap-maven-resolver\3.13.3\quarkus-bootstrap-maven-resolver-3.13.3.jar;C:\Users\azhar\.m2\repository\io\smallrye\beanbag\smallrye-beanbag-maven\1.5.2\smallrye-beanbag-maven-1.5.2.jar;C:\Users\azhar\.m2\repository\io\smallrye\beanbag\smallrye-beanbag-sisu\1.5.2\smallrye-beanbag-sisu-1.5.2.jar;C:\Users\azhar\.m2\repository\io\smallrye\beanbag\smallrye-beanbag\1.5.2\smallrye-beanbag-1.5.2.jar;C:\Users\azhar\.m2\repository\javax\inject\javax.inject\1\javax.inject-1.jar;C:\Users\azhar\.m2\repository\org\apache\maven\maven-artifact\3.9.8\maven-artifact-3.9.8.jar;C:\Users\azhar\.m2\repository\org\apache\maven\maven-builder-support\3.9.8\maven-builder-support-3.9.8.jar;C:\Users\azhar\.m2\repository\org\apache\maven\maven-model\3.9.8\maven-model-3.9.8.jar;C:\Users\azhar\.m2\repository\org\apache\maven\maven-model-builder\3.9.8\maven-model-builder-3.9.8.jar;C:\Users\azhar\.m2\repository\org\apache\maven\maven-repository-metadata\3.9.8\maven-repository-metadata-3.9.8.jar;C:\Users\azhar\.m2\repository\org\apache\maven\maven-settings\3.9.8\maven-settings-3.9.8.jar;C:\Users\azhar\.m2\repository\org\apache\maven\resolver\maven-resolver-api\1.9.20\maven-resolver-api-1.9.20.jar;C:\Users\azhar\.m2\repository\org\apache\maven\resolver\maven-resolver-impl\1.9.20\maven-resolver-impl-1.9.20.jar;C:\Users\azhar\.m2\repository\org\apache\maven\resolver\maven-resolver-named-locks\1.9.20\maven-resolver-named-locks-1.9.20.jar;C:\Users\azhar\.m2\repository\org\apache\maven\resolver\maven-resolver-spi\1.9.20\maven-resolver-spi-1.9.20.jar;C:\Users\azhar\.m2\repository\org\apache\maven\resolver\maven-resolver-util\1.9.20\maven-resolver-util-1.9.20.jar;C:\Users\azhar\.m2\repository\org\apache\maven\resolver\maven-resolver-transport-http\1.9.20\maven-resolver-transport-http-1.9.20.jar;C:\Users\azhar\.m2\repository\org\apache\maven\wagon\wagon-provider-api\3.5.3\wagon-provider-api-3.5.3.jar;C:\Users\azhar\.m2\repository\org\apache\maven\wagon\wagon-http-shared\3.5.3\wagon-http-shared-3.5.3.jar;C:\Users\azhar\.m2\repository\org\codehaus\plexus\plexus-interpolation\1.26\plexus-interpolation-1.26.jar;C:\Users\azhar\.m2\repository\org\codehaus\plexus\plexus-utils\3.5.1\plexus-utils-3.5.1.jar;C:\Users\azhar\.m2\repository\org\codehaus\plexus\plexus-xml\4.0.1\plexus-xml-4.0.1.jar;C:\Users\azhar\.m2\repository\org\apache\maven\maven-xml-impl\4.0.0-alpha-5\maven-xml-impl-4.0.0-alpha-5.jar;C:\Users\azhar\.m2\repository\org\apache\maven\maven-api-xml\4.0.0-alpha-5\maven-api-xml-4.0.0-alpha-5.jar;C:\Users\azhar\.m2\repository\org\apache\maven\maven-api-meta\4.0.0-alpha-5\maven-api-meta-4.0.0-alpha-5.jar;C:\Users\azhar\.m2\repository\org\codehaus\plexus\plexus-cipher\2.0\plexus-cipher-2.0.jar;C:\Users\azhar\.m2\repository\org\codehaus\plexus\plexus-sec-dispatcher\2.0\plexus-sec-dispatcher-2.0.jar;C:\Users\azhar\.m2\repository\org\apache\maven\maven-embedder\3.9.8\maven-embedder-3.9.8.jar;C:\Users\azhar\.m2\repository\org\apache\maven\maven-core\3.9.8\maven-core-3.9.8.jar;C:\Users\azhar\.m2\repository\org\codehaus\plexus\plexus-component-annotations\2.1.0\plexus-component-annotations-2.1.0.jar;C:\Users\azhar\.m2\repository\org\apache\maven\maven-plugin-api\3.9.8\maven-plugin-api-3.9.8.jar;C:\Users\azhar\.m2\repository\org\apache\maven\shared\maven-shared-utils\3.4.2\maven-shared-utils-3.4.2.jar;C:\Users\azhar\.m2\repository\com\google\inject\guice\5.1.0\guice-5.1.0.jar;C:\Users\azhar\.m2\repository\aopalliance\aopalliance\1.0\aopalliance-1.0.jar;C:\Users\azhar\.m2\repository\com\google\guava\guava\33.2.1-jre\guava-33.2.1-jre.jar;C:\Users\azhar\.m2\repository\com\google\guava\failureaccess\1.0.1\failureaccess-1.0.1.jar;C:\Users\azhar\.m2\repository\javax\annotation\javax.annotation-api\1.3.2\javax.annotation-api-1.3.2.jar;C:\Users\azhar\.m2\repository\org\codehaus\plexus\plexus-classworlds\2.6.0\plexus-classworlds-2.6.0.jar;C:\Users\azhar\.m2\repository\commons-cli\commons-cli\1.8.0\commons-cli-1.8.0.jar;C:\Users\azhar\.m2\repository\org\eclipse\sisu\org.eclipse.sisu.plexus\0.9.0.M3\org.eclipse.sisu.plexus-0.9.0.M3.jar;C:\Users\azhar\.m2\repository\org\apache\maven\maven-settings-builder\3.9.8\maven-settings-builder-3.9.8.jar;C:\Users\azhar\.m2\repository\org\apache\maven\maven-resolver-provider\3.9.8\maven-resolver-provider-3.9.8.jar;C:\Users\azhar\.m2\repository\org\apache\maven\resolver\maven-resolver-connector-basic\1.9.20\maven-resolver-connector-basic-1.9.20.jar;C:\Users\azhar\.m2\repository\org\apache\maven\resolver\maven-resolver-transport-wagon\1.9.20\maven-resolver-transport-wagon-1.9.20.jar;C:\Users\azhar\.m2\repository\org\apache\maven\wagon\wagon-http\3.5.3\wagon-http-3.5.3.jar;C:\Users\azhar\.m2\repository\org\apache\maven\wagon\wagon-file\3.5.3\wagon-file-3.5.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-bootstrap-gradle-resolver\3.13.3\quarkus-bootstrap-gradle-resolver-3.13.3.jar;C:\Users\azhar\.m2\repository\io\smallrye\jandex\3.2.2\jandex-3.2.2.jar;C:\Users\azhar\.m2\repository\commons-io\commons-io\2.16.1\commons-io-2.16.1.jar;C:\Users\azhar\.m2\repository\org\jboss\logging\commons-logging-jboss-logging\1.0.0.Final\commons-logging-jboss-logging-1.0.0.Final.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-junit5-properties\3.13.3\quarkus-junit5-properties-3.13.3.jar;C:\Users\azhar\.m2\repository\org\junit\jupiter\junit-jupiter\5.10.3\junit-jupiter-5.10.3.jar;C:\Users\azhar\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.3\junit-jupiter-api-5.10.3.jar;C:\Users\azhar\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\azhar\.m2\repository\org\junit\platform\junit-platform-commons\1.10.3\junit-platform-commons-1.10.3.jar;C:\Users\azhar\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\azhar\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.10.3\junit-jupiter-params-5.10.3.jar;C:\Users\azhar\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.3\junit-jupiter-engine-5.10.3.jar;C:\Users\azhar\.m2\repository\org\junit\platform\junit-platform-engine\1.10.3\junit-platform-engine-1.10.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-core\3.13.3\quarkus-core-3.13.3.jar;C:\Users\azhar\.m2\repository\jakarta\annotation\jakarta.annotation-api\3.0.0\jakarta.annotation-api-3.0.0.jar;C:\Users\azhar\.m2\repository\jakarta\enterprise\jakarta.enterprise.cdi-api\4.1.0\jakarta.enterprise.cdi-api-4.1.0.jar;C:\Users\azhar\.m2\repository\jakarta\enterprise\jakarta.enterprise.lang-model\4.1.0\jakarta.enterprise.lang-model-4.1.0.jar;C:\Users\azhar\.m2\repository\jakarta\el\jakarta.el-api\5.0.1\jakarta.el-api-5.0.1.jar;C:\Users\azhar\.m2\repository\jakarta\interceptor\jakarta.interceptor-api\2.2.0\jakarta.interceptor-api-2.2.0.jar;C:\Users\azhar\.m2\repository\jakarta\inject\jakarta.inject-api\2.0.1\jakarta.inject-api-2.0.1.jar;C:\Users\azhar\.m2\repository\io\smallrye\common\smallrye-common-os\2.5.0\smallrye-common-os-2.5.0.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-ide-launcher\3.13.3\quarkus-ide-launcher-3.13.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-development-mode-spi\3.13.3\quarkus-development-mode-spi-3.13.3.jar;C:\Users\azhar\.m2\repository\io\smallrye\config\smallrye-config\3.9.1\smallrye-config-3.9.1.jar;C:\Users\azhar\.m2\repository\io\smallrye\config\smallrye-config-core\3.9.1\smallrye-config-core-3.9.1.jar;C:\Users\azhar\.m2\repository\io\smallrye\common\smallrye-common-classloader\2.5.0\smallrye-common-classloader-2.5.0.jar;C:\Users\azhar\.m2\repository\io\smallrye\config\smallrye-config-common\3.9.1\smallrye-config-common-3.9.1.jar;C:\Users\azhar\.m2\repository\org\jboss\logging\jboss-logging\3.6.0.Final\jboss-logging-3.6.0.Final.jar;C:\Users\azhar\.m2\repository\org\jboss\logmanager\jboss-logmanager\3.0.6.Final\jboss-logmanager-3.0.6.Final.jar;C:\Users\azhar\.m2\repository\io\smallrye\common\smallrye-common-constraint\2.5.0\smallrye-common-constraint-2.5.0.jar;C:\Users\azhar\.m2\repository\io\smallrye\common\smallrye-common-cpu\2.5.0\smallrye-common-cpu-2.5.0.jar;C:\Users\azhar\.m2\repository\io\smallrye\common\smallrye-common-expression\2.5.0\smallrye-common-expression-2.5.0.jar;C:\Users\azhar\.m2\repository\io\smallrye\common\smallrye-common-function\2.5.0\smallrye-common-function-2.5.0.jar;C:\Users\azhar\.m2\repository\io\smallrye\common\smallrye-common-net\2.5.0\smallrye-common-net-2.5.0.jar;C:\Users\azhar\.m2\repository\io\smallrye\common\smallrye-common-ref\2.5.0\smallrye-common-ref-2.5.0.jar;C:\Users\azhar\.m2\repository\jakarta\json\jakarta.json-api\2.1.3\jakarta.json-api-2.1.3.jar;C:\Users\azhar\.m2\repository\org\jboss\logging\jboss-logging-annotations\3.0.0.Final\jboss-logging-annotations-3.0.0.Final.jar;C:\Users\azhar\.m2\repository\org\jboss\threads\jboss-threads\3.6.1.Final\jboss-threads-3.6.1.Final.jar;C:\Users\azhar\.m2\repository\org\slf4j\slf4j-api\2.0.6\slf4j-api-2.0.6.jar;C:\Users\azhar\.m2\repository\org\jboss\slf4j\slf4j-jboss-logmanager\2.0.0.Final\slf4j-jboss-logmanager-2.0.0.Final.jar;C:\Users\azhar\.m2\repository\org\wildfly\common\wildfly-common\1.7.0.Final\wildfly-common-1.7.0.Final.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-bootstrap-runner\3.13.3\quarkus-bootstrap-runner-3.13.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-fs-util\0.0.10\quarkus-fs-util-0.0.10.jar;C:\Users\azhar\.m2\repository\org\jboss\marshalling\jboss-marshalling\2.1.4.SP1\jboss-marshalling-2.1.4.SP1.jar;C:\Users\azhar\.m2\repository\io\rest-assured\rest-assured\5.5.0\rest-assured-5.5.0.jar;C:\Users\azhar\.m2\repository\org\apache\groovy\groovy\4.0.22\groovy-4.0.22.jar;C:\Users\azhar\.m2\repository\org\apache\groovy\groovy-xml\4.0.22\groovy-xml-4.0.22.jar;C:\Users\azhar\.m2\repository\org\apache\httpcomponents\httpclient\4.5.14\httpclient-4.5.14.jar;C:\Users\azhar\.m2\repository\org\apache\httpcomponents\httpcore\4.4.16\httpcore-4.4.16.jar;C:\Users\azhar\.m2\repository\commons-codec\commons-codec\1.17.1\commons-codec-1.17.1.jar;C:\Users\azhar\.m2\repository\org\apache\httpcomponents\httpmime\4.5.14\httpmime-4.5.14.jar;C:\Users\azhar\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar;C:\Users\azhar\.m2\repository\org\ccil\cowan\tagsoup\tagsoup\1.2.1\tagsoup-1.2.1.jar;C:\Users\azhar\.m2\repository\io\rest-assured\json-path\5.5.0\json-path-5.5.0.jar;C:\Users\azhar\.m2\repository\org\apache\groovy\groovy-json\4.0.22\groovy-json-4.0.22.jar;C:\Users\azhar\.m2\repository\io\rest-assured\rest-assured-common\5.5.0\rest-assured-common-5.5.0.jar;C:\Users\azhar\.m2\repository\io\rest-assured\xml-path\5.5.0\xml-path-5.5.0.jar;C:\Users\azhar\.m2\repository\org\apache\commons\commons-lang3\3.14.0\commons-lang3-3.14.0.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-junit5-mockito\3.13.3\quarkus-junit5-mockito-3.13.3.jar;C:\Users\azhar\.m2\repository\org\mockito\mockito-junit-jupiter\5.12.0\mockito-junit-jupiter-5.12.0.jar;C:\Users\azhar\.m2\repository\org\mockito\mockito-core\5.12.0\mockito-core-5.12.0.jar;C:\Users\azhar\.m2\repository\net\bytebuddy\byte-buddy-agent\1.14.15\byte-buddy-agent-1.14.15.jar;C:\Users\azhar\.m2\repository\org\objenesis\objenesis\3.3\objenesis-3.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-junit5-mockito-config\3.13.3\quarkus-junit5-mockito-config-3.13.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-arc-deployment\3.13.3\quarkus-arc-deployment-3.13.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-smallrye-context-propagation-spi\3.13.3\quarkus-smallrye-context-propagation-spi-3.13.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-vertx-http-dev-ui-spi\3.13.3\quarkus-vertx-http-dev-ui-spi-3.13.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\arc\arc-processor\3.13.3\arc-processor-3.13.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-arc-test-supplement\3.13.3\quarkus-arc-test-supplement-3.13.3.jar;C:\Users\azhar\.m2\repository\org\mockito\mockito-subclass\5.12.0\mockito-subclass-5.12.0.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-mutiny\3.13.3\quarkus-mutiny-3.13.3.jar;C:\Users\azhar\.m2\repository\io\smallrye\reactive\mutiny\2.6.2\mutiny-2.6.2.jar;C:\Users\azhar\.m2\repository\io\smallrye\common\smallrye-common-annotation\2.5.0\smallrye-common-annotation-2.5.0.jar;C:\Users\azhar\.m2\repository\org\jctools\jctools-core\4.0.5\jctools-core-4.0.5.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-smallrye-context-propagation\3.13.3\quarkus-smallrye-context-propagation-3.13.3.jar;C:\Users\azhar\.m2\repository\io\smallrye\smallrye-context-propagation\2.1.2\smallrye-context-propagation-2.1.2.jar;C:\Users\azhar\.m2\repository\io\smallrye\smallrye-context-propagation-api\2.1.2\smallrye-context-propagation-api-2.1.2.jar;C:\Users\azhar\.m2\repository\io\smallrye\smallrye-context-propagation-storage\2.1.2\smallrye-context-propagation-storage-2.1.2.jar;C:\Users\azhar\.m2\repository\io\smallrye\reactive\mutiny-smallrye-context-propagation\2.6.2\mutiny-smallrye-context-propagation-2.6.2.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-test-h2\3.13.3\quarkus-test-h2-3.13.3.jar;C:\Users\azhar\.m2\repository\com\h2database\h2\2.2.224\h2-2.2.224.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-jdbc-h2\3.13.3\quarkus-jdbc-h2-3.13.3.jar;C:\Users\azhar\.m2\repository\org\locationtech\jts\jts-core\1.17.0\jts-core-1.17.0.jar;C:\Users\azhar\.m2\repository\org\testcontainers\postgresql\1.19.8\postgresql-1.19.8.jar;C:\Users\azhar\.m2\repository\org\testcontainers\jdbc\1.19.8\jdbc-1.19.8.jar;C:\Users\azhar\.m2\repository\org\testcontainers\database-commons\1.19.8\database-commons-1.19.8.jar;C:\Users\azhar\.m2\repository\org\testcontainers\junit-jupiter\1.19.8\junit-jupiter-1.19.8.jar;C:\Users\azhar\.m2\repository\org\testcontainers\testcontainers\1.19.8\testcontainers-1.19.8.jar;C:\Users\azhar\.m2\repository\junit\junit\4.13.2\junit-4.13.2.jar;C:\Users\azhar\.m2\repository\org\apache\commons\commons-compress\1.26.2\commons-compress-1.26.2.jar;C:\Users\azhar\.m2\repository\org\rnorth\duct-tape\duct-tape\1.0.8\duct-tape-1.0.8.jar;C:\Users\azhar\.m2\repository\org\jetbrains\annotations\24.1.0\annotations-24.1.0.jar;C:\Users\azhar\.m2\repository\com\github\docker-java\docker-java-api\3.3.6\docker-java-api-3.3.6.jar;C:\Users\azhar\.m2\repository\com\github\docker-java\docker-java-transport-zerodep\3.3.6\docker-java-transport-zerodep-3.3.6.jar;C:\Users\azhar\.m2\repository\com\github\docker-java\docker-java-transport\3.3.6\docker-java-transport-3.3.6.jar;C:\Users\azhar\.m2\repository\net\java\dev\jna\jna\5.8.0\jna-5.8.0.jar;C:\Users\azhar\.m2\repository\io\quarkiverse\openapi\generator\quarkus-openapi-generator-server\2.4.7\quarkus-openapi-generator-server-2.4.7.jar;C:\Users\azhar\.m2\repository\io\apicurio\apicurio-codegen\1.1.1.Final\apicurio-codegen-1.1.1.Final.jar;C:\Users\azhar\.m2\repository\io\apicurio\apicurio-data-models\2.0.4\apicurio-data-models-2.0.4.jar;C:\Users\azhar\.m2\repository\commons-lang\commons-lang\2.6\commons-lang-2.6.jar;C:\Users\azhar\.m2\repository\org\apache\commons\commons-pool2\2.12.0\commons-pool2-2.12.0.jar;C:\Users\azhar\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.17.2\jackson-annotations-2.17.2.jar;C:\Users\azhar\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.17.2\jackson-core-2.17.2.jar;C:\Users\azhar\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.17.2\jackson-databind-2.17.2.jar;C:\Users\azhar\.m2\repository\com\fasterxml\jackson\dataformat\jackson-dataformat-yaml\2.17.2\jackson-dataformat-yaml-2.17.2.jar;C:\Users\azhar\.m2\repository\org\yaml\snakeyaml\2.2\snakeyaml-2.2.jar;C:\Users\azhar\.m2\repository\org\json\json\20231013\json-20231013.jar;C:\Users\azhar\.m2\repository\org\jboss\forge\roaster\roaster-api\2.28.0.Final\roaster-api-2.28.0.Final.jar;C:\Users\azhar\.m2\repository\org\jboss\forge\roaster\roaster-jdt\2.28.0.Final\roaster-jdt-2.28.0.Final.jar;C:\Users\azhar\.m2\repository\org\commonmark\commonmark\0.21.0\commonmark-0.21.0.jar;C:\Users\azhar\.m2\repository\org\jsonschema2pojo\jsonschema2pojo-core\1.2.1\jsonschema2pojo-core-1.2.1.jar;C:\Users\azhar\.m2\repository\javax\json\bind\javax.json.bind-api\1.0\javax.json.bind-api-1.0.jar;C:\Users\azhar\.m2\repository\jakarta\json\bind\jakarta.json.bind-api\3.0.1\jakarta.json.bind-api-3.0.1.jar;C:\Users\azhar\.m2\repository\com\google\code\javaparser\javaparser\1.0.11\javaparser-1.0.11.jar;C:\Users\azhar\.m2\repository\com\google\code\gson\gson\2.11.0\gson-2.11.0.jar;C:\Users\azhar\.m2\repository\com\google\code\findbugs\jsr305\3.0.2\jsr305-3.0.2.jar;C:\Users\azhar\.m2\repository\javax\validation\validation-api\2.0.1.Final\validation-api-2.0.1.Final.jar;C:\Users\azhar\.m2\repository\jakarta\validation\jakarta.validation-api\3.0.2\jakarta.validation-api-3.0.2.jar;C:\Users\azhar\.m2\repository\joda-time\joda-time\2.12.2\joda-time-2.12.2.jar;C:\Users\azhar\.m2\repository\com\google\code\findbugs\annotations\1.3.9\annotations-1.3.9.jar;C:\Users\azhar\.m2\repository\com\sun\codemodel\codemodel\2.6\codemodel-2.6.jar;C:\Users\azhar\.m2\repository\jakarta\ws\rs\jakarta.ws.rs-api\3.1.0\jakarta.ws.rs-api-3.1.0.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-smallrye-openapi\3.13.3\quarkus-smallrye-openapi-3.13.3.jar;C:\Users\azhar\.m2\repository\io\smallrye\smallrye-open-api-core\3.10.0\smallrye-open-api-core-3.10.0.jar;C:\Users\azhar\.m2\repository\org\eclipse\microprofile\openapi\microprofile-openapi-api\3.1.1\microprofile-openapi-api-3.1.1.jar;C:\Users\azhar\.m2\repository\org\eclipse\microprofile\config\microprofile-config-api\3.1\microprofile-config-api-3.1.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-vertx-http\3.13.3\quarkus-vertx-http-3.13.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-security-runtime-spi\3.13.3\quarkus-security-runtime-spi-3.13.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-tls-registry\3.13.3\quarkus-tls-registry-3.13.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-credentials\3.13.3\quarkus-credentials-3.13.3.jar;C:\Users\azhar\.m2\repository\io\smallrye\common\smallrye-common-vertx-context\2.5.0\smallrye-common-vertx-context-2.5.0.jar;C:\Users\azhar\.m2\repository\io\quarkus\security\quarkus-security\2.1.0\quarkus-security-2.1.0.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-vertx\3.13.3\quarkus-vertx-3.13.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-netty\3.13.3\quarkus-netty-3.13.3.jar;C:\Users\azhar\.m2\repository\io\netty\netty-codec\4.1.111.Final\netty-codec-4.1.111.Final.jar;C:\Users\azhar\.m2\repository\com\aayushatharva\brotli4j\brotli4j\1.16.0\brotli4j-1.16.0.jar;C:\Users\azhar\.m2\repository\com\aayushatharva\brotli4j\service\1.16.0\service-1.16.0.jar;C:\Users\azhar\.m2\repository\com\aayushatharva\brotli4j\native-windows-x86_64\1.16.0\native-windows-x86_64-1.16.0.jar;C:\Users\azhar\.m2\repository\io\netty\netty-codec-haproxy\4.1.111.Final\netty-codec-haproxy-4.1.111.Final.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-vertx-latebound-mdc-provider\3.13.3\quarkus-vertx-latebound-mdc-provider-3.13.3.jar;C:\Users\azhar\.m2\repository\io\smallrye\smallrye-fault-tolerance-vertx\6.3.0\smallrye-fault-tolerance-vertx-6.3.0.jar;C:\Users\azhar\.m2\repository\io\smallrye\reactive\smallrye-mutiny-vertx-web\3.14.0\smallrye-mutiny-vertx-web-3.14.0.jar;C:\Users\azhar\.m2\repository\io\smallrye\reactive\smallrye-mutiny-vertx-web-common\3.14.0\smallrye-mutiny-vertx-web-common-3.14.0.jar;C:\Users\azhar\.m2\repository\io\smallrye\reactive\smallrye-mutiny-vertx-auth-common\3.14.0\smallrye-mutiny-vertx-auth-common-3.14.0.jar;C:\Users\azhar\.m2\repository\io\smallrye\reactive\smallrye-mutiny-vertx-bridge-common\3.14.0\smallrye-mutiny-vertx-bridge-common-3.14.0.jar;C:\Users\azhar\.m2\repository\io\smallrye\reactive\smallrye-mutiny-vertx-uri-template\3.14.0\smallrye-mutiny-vertx-uri-template-3.14.0.jar;C:\Users\azhar\.m2\repository\io\vertx\vertx-uri-template\4.5.9\vertx-uri-template-4.5.9.jar;C:\Users\azhar\.m2\repository\io\vertx\vertx-web\4.5.9\vertx-web-4.5.9.jar;C:\Users\azhar\.m2\repository\io\vertx\vertx-web-common\4.5.9\vertx-web-common-4.5.9.jar;C:\Users\azhar\.m2\repository\io\vertx\vertx-auth-common\4.5.9\vertx-auth-common-4.5.9.jar;C:\Users\azhar\.m2\repository\io\vertx\vertx-bridge-common\4.5.9\vertx-bridge-common-4.5.9.jar;C:\Users\azhar\.m2\repository\io\github\crac\org-crac\0.1.3\org-crac-0.1.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-swagger-ui\3.13.3\quarkus-swagger-ui-3.13.3.jar;"/>
+    <property name="java.vm.vendor" value="Oracle Corporation"/>
+    <property name="sun.arch.data.model" value="64"/>
+    <property name="net.bytebuddy.experimental" value="true"/>
+    <property name="user.variant" value=""/>
+    <property name="java.vendor.url" value="https://java.oracle.com/"/>
+    <property name="user.timezone" value="Asia/Calcutta"/>
+    <property name="logging.initial-configurator.min-level" value="500"/>
+    <property name="java.vm.specification.version" value="17"/>
+    <property name="os.name" value="Windows 11"/>
+    <property name="sun.java.launcher" value="SUN_STANDARD"/>
+    <property name="user.country" value="IN"/>
+    <property name="groovy.use.classvalue" value="false"/>
+    <property name="mp.openapi.extensions.smallrye.defaultProduces" value="application/json"/>
+    <property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-17.0.10\bin"/>
+    <property name="sun.java.command" value="C:\Users\azhar\AppData\Local\Temp\surefire4536859641001600185\surefirebooter-20260330195056336_3.jar C:\Users\azhar\AppData\Local\Temp\surefire4536859641001600185 2026-03-30T19-50-56_170-jvmRun1 surefire-20260330195056336_1tmp surefire_0-20260330195056336_2tmp"/>
+    <property name="jdk.debug" value="release"/>
+    <property name="maven.home" value="C:\Users\azhar\.m2\wrapper\dists\apache-maven-3.8.6-bin\67568434\apache-maven-3.8.6"/>
+    <property name="surefire.test.class.path" value="C:\Users\azhar\Downloads\hackathon-java-assignment-20260330T034550Z-3-001\hackathon-java-assignment\hackathon-java-assignment\target\test-classes;C:\Users\azhar\Downloads\hackathon-java-assignment-20260330T034550Z-3-001\hackathon-java-assignment\hackathon-java-assignment\target\classes;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-hibernate-orm-panache\3.13.3\quarkus-hibernate-orm-panache-3.13.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-hibernate-orm\3.13.3\quarkus-hibernate-orm-3.13.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-agroal\3.13.3\quarkus-agroal-3.13.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-datasource\3.13.3\quarkus-datasource-3.13.3.jar;C:\Users\azhar\.m2\repository\io\agroal\agroal-api\2.4\agroal-api-2.4.jar;C:\Users\azhar\.m2\repository\io\agroal\agroal-narayana\2.4\agroal-narayana-2.4.jar;C:\Users\azhar\.m2\repository\org\jboss\jboss-transaction-spi\8.0.0.Final\jboss-transaction-spi-8.0.0.Final.jar;C:\Users\azhar\.m2\repository\io\agroal\agroal-pool\2.4\agroal-pool-2.4.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-narayana-jta\3.13.3\quarkus-narayana-jta-3.13.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-transaction-annotations\3.13.3\quarkus-transaction-annotations-3.13.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-datasource-common\3.13.3\quarkus-datasource-common-3.13.3.jar;C:\Users\azhar\.m2\repository\io\smallrye\smallrye-context-propagation-jta\2.1.2\smallrye-context-propagation-jta-2.1.2.jar;C:\Users\azhar\.m2\repository\io\smallrye\reactive\smallrye-reactive-converter-api\3.0.1\smallrye-reactive-converter-api-3.0.1.jar;C:\Users\azhar\.m2\repository\org\reactivestreams\reactive-streams\1.0.4\reactive-streams-1.0.4.jar;C:\Users\azhar\.m2\repository\io\smallrye\reactive\smallrye-reactive-converter-mutiny\3.0.1\smallrye-reactive-converter-mutiny-3.0.1.jar;C:\Users\azhar\.m2\repository\io\smallrye\reactive\mutiny-zero-flow-adapters\1.1.0\mutiny-zero-flow-adapters-1.1.0.jar;C:\Users\azhar\.m2\repository\org\jboss\narayana\jta\narayana-jta\7.0.2.Final\narayana-jta-7.0.2.Final.jar;C:\Users\azhar\.m2\repository\jakarta\resource\jakarta.resource-api\2.1.0\jakarta.resource-api-2.1.0.jar;C:\Users\azhar\.m2\repository\org\jboss\invocation\jboss-invocation\2.0.0.Final\jboss-invocation-2.0.0.Final.jar;C:\Users\azhar\.m2\repository\org\eclipse\microprofile\reactive-streams-operators\microprofile-reactive-streams-operators-api\3.0\microprofile-reactive-streams-operators-api-3.0.jar;C:\Users\azhar\.m2\repository\org\jboss\narayana\jts\narayana-jts-integration\7.0.2.Final\narayana-jts-integration-7.0.2.Final.jar;C:\Users\azhar\.m2\repository\org\hibernate\orm\hibernate-core\6.5.2.Final\hibernate-core-6.5.2.Final.jar;C:\Users\azhar\.m2\repository\com\fasterxml\classmate\1.7.0\classmate-1.7.0.jar;C:\Users\azhar\.m2\repository\org\antlr\antlr4-runtime\4.13.0\antlr4-runtime-4.13.0.jar;C:\Users\azhar\.m2\repository\net\bytebuddy\byte-buddy\1.14.15\byte-buddy-1.14.15.jar;C:\Users\azhar\.m2\repository\org\hibernate\common\hibernate-commons-annotations\6.0.6.Final\hibernate-commons-annotations-6.0.6.Final.jar;C:\Users\azhar\.m2\repository\org\hibernate\orm\hibernate-graalvm\6.5.2.Final\hibernate-graalvm-6.5.2.Final.jar;C:\Users\azhar\.m2\repository\org\glassfish\jaxb\jaxb-runtime\4.0.5\jaxb-runtime-4.0.5.jar;C:\Users\azhar\.m2\repository\org\glassfish\jaxb\jaxb-core\4.0.5\jaxb-core-4.0.5.jar;C:\Users\azhar\.m2\repository\org\eclipse\angus\angus-activation\2.0.2\angus-activation-2.0.2.jar;C:\Users\azhar\.m2\repository\org\glassfish\jaxb\txw2\4.0.5\txw2-4.0.5.jar;C:\Users\azhar\.m2\repository\com\sun\istack\istack-commons-runtime\4.1.2\istack-commons-runtime-4.1.2.jar;C:\Users\azhar\.m2\repository\jakarta\xml\bind\jakarta.xml.bind-api\4.0.2\jakarta.xml.bind-api-4.0.2.jar;C:\Users\azhar\.m2\repository\jakarta\activation\jakarta.activation-api\2.1.3\jakarta.activation-api-2.1.3.jar;C:\Users\azhar\.m2\repository\jakarta\persistence\jakarta.persistence-api\3.1.0\jakarta.persistence-api-3.1.0.jar;C:\Users\azhar\.m2\repository\jakarta\transaction\jakarta.transaction-api\2.0.1\jakarta.transaction-api-2.0.1.jar;C:\Users\azhar\.m2\repository\org\hibernate\quarkus-local-cache\0.3.0\quarkus-local-cache-0.3.0.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-caffeine\3.13.3\quarkus-caffeine-3.13.3.jar;C:\Users\azhar\.m2\repository\com\github\ben-manes\caffeine\caffeine\3.1.5\caffeine-3.1.5.jar;C:\Users\azhar\.m2\repository\com\google\errorprone\error_prone_annotations\2.29.0\error_prone_annotations-2.29.0.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-hibernate-orm-panache-common\3.13.3\quarkus-hibernate-orm-panache-common-3.13.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-panache-hibernate-common\3.13.3\quarkus-panache-hibernate-common-3.13.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-arc\3.13.3\quarkus-arc-3.13.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\arc\arc\3.13.3\arc-3.13.3.jar;C:\Users\azhar\.m2\repository\org\eclipse\microprofile\context-propagation\microprofile-context-propagation-api\1.3\microprofile-context-propagation-api-1.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-panache-common\3.13.3\quarkus-panache-common-3.13.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-rest-jackson\3.13.3\quarkus-rest-jackson-3.13.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-rest\3.13.3\quarkus-rest-3.13.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-rest-common\3.13.3\quarkus-rest-common-3.13.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\resteasy\reactive\resteasy-reactive-common\3.13.3\resteasy-reactive-common-3.13.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\resteasy\reactive\resteasy-reactive-common-types\3.13.3\resteasy-reactive-common-types-3.13.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\resteasy\reactive\resteasy-reactive-vertx\3.13.3\resteasy-reactive-vertx-3.13.3.jar;C:\Users\azhar\.m2\repository\io\smallrye\reactive\smallrye-mutiny-vertx-core\3.14.0\smallrye-mutiny-vertx-core-3.14.0.jar;C:\Users\azhar\.m2\repository\io\smallrye\reactive\smallrye-mutiny-vertx-runtime\3.14.0\smallrye-mutiny-vertx-runtime-3.14.0.jar;C:\Users\azhar\.m2\repository\io\smallrye\reactive\vertx-mutiny-generator\3.14.0\vertx-mutiny-generator-3.14.0.jar;C:\Users\azhar\.m2\repository\io\vertx\vertx-codegen\4.5.9\vertx-codegen-4.5.9.jar;C:\Users\azhar\.m2\repository\io\quarkus\resteasy\reactive\resteasy-reactive\3.13.3\resteasy-reactive-3.13.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\vertx\utils\quarkus-vertx-utils\3.13.3\quarkus-vertx-utils-3.13.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-jsonp\3.13.3\quarkus-jsonp-3.13.3.jar;C:\Users\azhar\.m2\repository\org\eclipse\parsson\parsson\1.1.7\parsson-1.1.7.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-virtual-threads\3.13.3\quarkus-virtual-threads-3.13.3.jar;C:\Users\azhar\.m2\repository\io\vertx\vertx-core\4.5.9\vertx-core-4.5.9.jar;C:\Users\azhar\.m2\repository\io\netty\netty-common\4.1.111.Final\netty-common-4.1.111.Final.jar;C:\Users\azhar\.m2\repository\io\netty\netty-buffer\4.1.111.Final\netty-buffer-4.1.111.Final.jar;C:\Users\azhar\.m2\repository\io\netty\netty-transport\4.1.111.Final\netty-transport-4.1.111.Final.jar;C:\Users\azhar\.m2\repository\io\netty\netty-handler\4.1.111.Final\netty-handler-4.1.111.Final.jar;C:\Users\azhar\.m2\repository\io\netty\netty-transport-native-unix-common\4.1.111.Final\netty-transport-native-unix-common-4.1.111.Final.jar;C:\Users\azhar\.m2\repository\io\netty\netty-handler-proxy\4.1.111.Final\netty-handler-proxy-4.1.111.Final.jar;C:\Users\azhar\.m2\repository\io\netty\netty-codec-socks\4.1.111.Final\netty-codec-socks-4.1.111.Final.jar;C:\Users\azhar\.m2\repository\io\netty\netty-codec-http\4.1.111.Final\netty-codec-http-4.1.111.Final.jar;C:\Users\azhar\.m2\repository\io\netty\netty-codec-http2\4.1.111.Final\netty-codec-http2-4.1.111.Final.jar;C:\Users\azhar\.m2\repository\io\netty\netty-resolver\4.1.111.Final\netty-resolver-4.1.111.Final.jar;C:\Users\azhar\.m2\repository\io\netty\netty-resolver-dns\4.1.111.Final\netty-resolver-dns-4.1.111.Final.jar;C:\Users\azhar\.m2\repository\io\netty\netty-codec-dns\4.1.111.Final\netty-codec-dns-4.1.111.Final.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-rest-jackson-common\3.13.3\quarkus-rest-jackson-common-3.13.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\resteasy\reactive\resteasy-reactive-jackson\3.13.3\resteasy-reactive-jackson-3.13.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-jackson\3.13.3\quarkus-jackson-3.13.3.jar;C:\Users\azhar\.m2\repository\com\fasterxml\jackson\datatype\jackson-datatype-jsr310\2.17.2\jackson-datatype-jsr310-2.17.2.jar;C:\Users\azhar\.m2\repository\com\fasterxml\jackson\datatype\jackson-datatype-jdk8\2.17.2\jackson-datatype-jdk8-2.17.2.jar;C:\Users\azhar\.m2\repository\com\fasterxml\jackson\module\jackson-module-parameter-names\2.17.2\jackson-module-parameter-names-2.17.2.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-jdbc-postgresql\3.13.3\quarkus-jdbc-postgresql-3.13.3.jar;C:\Users\azhar\.m2\repository\org\postgresql\postgresql\42.7.3\postgresql-42.7.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-junit5\3.13.3\quarkus-junit5-3.13.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-bootstrap-core\3.13.3\quarkus-bootstrap-core-3.13.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-classloader-commons\3.13.3\quarkus-classloader-commons-3.13.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-bootstrap-app-model\3.13.3\quarkus-bootstrap-app-model-3.13.3.jar;C:\Users\azhar\.m2\repository\io\smallrye\common\smallrye-common-io\2.5.0\smallrye-common-io-2.5.0.jar;C:\Users\azhar\.m2\repository\org\eclipse\sisu\org.eclipse.sisu.inject\0.9.0.M3\org.eclipse.sisu.inject-0.9.0.M3.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-test-common\3.13.3\quarkus-test-common-3.13.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-core-deployment\3.13.3\quarkus-core-deployment-3.13.3.jar;C:\Users\azhar\.m2\repository\org\aesh\readline\2.6\readline-2.6.jar;C:\Users\azhar\.m2\repository\org\fusesource\jansi\jansi\2.4.0\jansi-2.4.0.jar;C:\Users\azhar\.m2\repository\org\aesh\aesh\2.8.2\aesh-2.8.2.jar;C:\Users\azhar\.m2\repository\io\quarkus\gizmo\gizmo\1.8.0\gizmo-1.8.0.jar;C:\Users\azhar\.m2\repository\org\ow2\asm\asm-util\9.7\asm-util-9.7.jar;C:\Users\azhar\.m2\repository\org\ow2\asm\asm-analysis\9.7\asm-analysis-9.7.jar;C:\Users\azhar\.m2\repository\org\ow2\asm\asm\9.7\asm-9.7.jar;C:\Users\azhar\.m2\repository\org\ow2\asm\asm-commons\9.7\asm-commons-9.7.jar;C:\Users\azhar\.m2\repository\org\ow2\asm\asm-tree\9.7\asm-tree-9.7.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-hibernate-validator-spi\3.13.3\quarkus-hibernate-validator-spi-3.13.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-class-change-agent\3.13.3\quarkus-class-change-agent-3.13.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-devtools-utilities\3.13.3\quarkus-devtools-utilities-3.13.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-builder\3.13.3\quarkus-builder-3.13.3.jar;C:\Users\azhar\.m2\repository\org\graalvm\sdk\nativeimage\23.1.2\nativeimage-23.1.2.jar;C:\Users\azhar\.m2\repository\org\graalvm\sdk\word\23.1.2\word-23.1.2.jar;C:\Users\azhar\.m2\repository\org\junit\platform\junit-platform-launcher\1.10.3\junit-platform-launcher-1.10.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-bootstrap-maven-resolver\3.13.3\quarkus-bootstrap-maven-resolver-3.13.3.jar;C:\Users\azhar\.m2\repository\io\smallrye\beanbag\smallrye-beanbag-maven\1.5.2\smallrye-beanbag-maven-1.5.2.jar;C:\Users\azhar\.m2\repository\io\smallrye\beanbag\smallrye-beanbag-sisu\1.5.2\smallrye-beanbag-sisu-1.5.2.jar;C:\Users\azhar\.m2\repository\io\smallrye\beanbag\smallrye-beanbag\1.5.2\smallrye-beanbag-1.5.2.jar;C:\Users\azhar\.m2\repository\javax\inject\javax.inject\1\javax.inject-1.jar;C:\Users\azhar\.m2\repository\org\apache\maven\maven-artifact\3.9.8\maven-artifact-3.9.8.jar;C:\Users\azhar\.m2\repository\org\apache\maven\maven-builder-support\3.9.8\maven-builder-support-3.9.8.jar;C:\Users\azhar\.m2\repository\org\apache\maven\maven-model\3.9.8\maven-model-3.9.8.jar;C:\Users\azhar\.m2\repository\org\apache\maven\maven-model-builder\3.9.8\maven-model-builder-3.9.8.jar;C:\Users\azhar\.m2\repository\org\apache\maven\maven-repository-metadata\3.9.8\maven-repository-metadata-3.9.8.jar;C:\Users\azhar\.m2\repository\org\apache\maven\maven-settings\3.9.8\maven-settings-3.9.8.jar;C:\Users\azhar\.m2\repository\org\apache\maven\resolver\maven-resolver-api\1.9.20\maven-resolver-api-1.9.20.jar;C:\Users\azhar\.m2\repository\org\apache\maven\resolver\maven-resolver-impl\1.9.20\maven-resolver-impl-1.9.20.jar;C:\Users\azhar\.m2\repository\org\apache\maven\resolver\maven-resolver-named-locks\1.9.20\maven-resolver-named-locks-1.9.20.jar;C:\Users\azhar\.m2\repository\org\apache\maven\resolver\maven-resolver-spi\1.9.20\maven-resolver-spi-1.9.20.jar;C:\Users\azhar\.m2\repository\org\apache\maven\resolver\maven-resolver-util\1.9.20\maven-resolver-util-1.9.20.jar;C:\Users\azhar\.m2\repository\org\apache\maven\resolver\maven-resolver-transport-http\1.9.20\maven-resolver-transport-http-1.9.20.jar;C:\Users\azhar\.m2\repository\org\apache\maven\wagon\wagon-provider-api\3.5.3\wagon-provider-api-3.5.3.jar;C:\Users\azhar\.m2\repository\org\apache\maven\wagon\wagon-http-shared\3.5.3\wagon-http-shared-3.5.3.jar;C:\Users\azhar\.m2\repository\org\codehaus\plexus\plexus-interpolation\1.26\plexus-interpolation-1.26.jar;C:\Users\azhar\.m2\repository\org\codehaus\plexus\plexus-utils\3.5.1\plexus-utils-3.5.1.jar;C:\Users\azhar\.m2\repository\org\codehaus\plexus\plexus-xml\4.0.1\plexus-xml-4.0.1.jar;C:\Users\azhar\.m2\repository\org\apache\maven\maven-xml-impl\4.0.0-alpha-5\maven-xml-impl-4.0.0-alpha-5.jar;C:\Users\azhar\.m2\repository\org\apache\maven\maven-api-xml\4.0.0-alpha-5\maven-api-xml-4.0.0-alpha-5.jar;C:\Users\azhar\.m2\repository\org\apache\maven\maven-api-meta\4.0.0-alpha-5\maven-api-meta-4.0.0-alpha-5.jar;C:\Users\azhar\.m2\repository\org\codehaus\plexus\plexus-cipher\2.0\plexus-cipher-2.0.jar;C:\Users\azhar\.m2\repository\org\codehaus\plexus\plexus-sec-dispatcher\2.0\plexus-sec-dispatcher-2.0.jar;C:\Users\azhar\.m2\repository\org\apache\maven\maven-embedder\3.9.8\maven-embedder-3.9.8.jar;C:\Users\azhar\.m2\repository\org\apache\maven\maven-core\3.9.8\maven-core-3.9.8.jar;C:\Users\azhar\.m2\repository\org\codehaus\plexus\plexus-component-annotations\2.1.0\plexus-component-annotations-2.1.0.jar;C:\Users\azhar\.m2\repository\org\apache\maven\maven-plugin-api\3.9.8\maven-plugin-api-3.9.8.jar;C:\Users\azhar\.m2\repository\org\apache\maven\shared\maven-shared-utils\3.4.2\maven-shared-utils-3.4.2.jar;C:\Users\azhar\.m2\repository\com\google\inject\guice\5.1.0\guice-5.1.0.jar;C:\Users\azhar\.m2\repository\aopalliance\aopalliance\1.0\aopalliance-1.0.jar;C:\Users\azhar\.m2\repository\com\google\guava\guava\33.2.1-jre\guava-33.2.1-jre.jar;C:\Users\azhar\.m2\repository\com\google\guava\failureaccess\1.0.1\failureaccess-1.0.1.jar;C:\Users\azhar\.m2\repository\javax\annotation\javax.annotation-api\1.3.2\javax.annotation-api-1.3.2.jar;C:\Users\azhar\.m2\repository\org\codehaus\plexus\plexus-classworlds\2.6.0\plexus-classworlds-2.6.0.jar;C:\Users\azhar\.m2\repository\commons-cli\commons-cli\1.8.0\commons-cli-1.8.0.jar;C:\Users\azhar\.m2\repository\org\eclipse\sisu\org.eclipse.sisu.plexus\0.9.0.M3\org.eclipse.sisu.plexus-0.9.0.M3.jar;C:\Users\azhar\.m2\repository\org\apache\maven\maven-settings-builder\3.9.8\maven-settings-builder-3.9.8.jar;C:\Users\azhar\.m2\repository\org\apache\maven\maven-resolver-provider\3.9.8\maven-resolver-provider-3.9.8.jar;C:\Users\azhar\.m2\repository\org\apache\maven\resolver\maven-resolver-connector-basic\1.9.20\maven-resolver-connector-basic-1.9.20.jar;C:\Users\azhar\.m2\repository\org\apache\maven\resolver\maven-resolver-transport-wagon\1.9.20\maven-resolver-transport-wagon-1.9.20.jar;C:\Users\azhar\.m2\repository\org\apache\maven\wagon\wagon-http\3.5.3\wagon-http-3.5.3.jar;C:\Users\azhar\.m2\repository\org\apache\maven\wagon\wagon-file\3.5.3\wagon-file-3.5.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-bootstrap-gradle-resolver\3.13.3\quarkus-bootstrap-gradle-resolver-3.13.3.jar;C:\Users\azhar\.m2\repository\io\smallrye\jandex\3.2.2\jandex-3.2.2.jar;C:\Users\azhar\.m2\repository\commons-io\commons-io\2.16.1\commons-io-2.16.1.jar;C:\Users\azhar\.m2\repository\org\jboss\logging\commons-logging-jboss-logging\1.0.0.Final\commons-logging-jboss-logging-1.0.0.Final.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-junit5-properties\3.13.3\quarkus-junit5-properties-3.13.3.jar;C:\Users\azhar\.m2\repository\org\junit\jupiter\junit-jupiter\5.10.3\junit-jupiter-5.10.3.jar;C:\Users\azhar\.m2\repository\org\junit\jupiter\junit-jupiter-api\5.10.3\junit-jupiter-api-5.10.3.jar;C:\Users\azhar\.m2\repository\org\opentest4j\opentest4j\1.3.0\opentest4j-1.3.0.jar;C:\Users\azhar\.m2\repository\org\junit\platform\junit-platform-commons\1.10.3\junit-platform-commons-1.10.3.jar;C:\Users\azhar\.m2\repository\org\apiguardian\apiguardian-api\1.1.2\apiguardian-api-1.1.2.jar;C:\Users\azhar\.m2\repository\org\junit\jupiter\junit-jupiter-params\5.10.3\junit-jupiter-params-5.10.3.jar;C:\Users\azhar\.m2\repository\org\junit\jupiter\junit-jupiter-engine\5.10.3\junit-jupiter-engine-5.10.3.jar;C:\Users\azhar\.m2\repository\org\junit\platform\junit-platform-engine\1.10.3\junit-platform-engine-1.10.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-core\3.13.3\quarkus-core-3.13.3.jar;C:\Users\azhar\.m2\repository\jakarta\annotation\jakarta.annotation-api\3.0.0\jakarta.annotation-api-3.0.0.jar;C:\Users\azhar\.m2\repository\jakarta\enterprise\jakarta.enterprise.cdi-api\4.1.0\jakarta.enterprise.cdi-api-4.1.0.jar;C:\Users\azhar\.m2\repository\jakarta\enterprise\jakarta.enterprise.lang-model\4.1.0\jakarta.enterprise.lang-model-4.1.0.jar;C:\Users\azhar\.m2\repository\jakarta\el\jakarta.el-api\5.0.1\jakarta.el-api-5.0.1.jar;C:\Users\azhar\.m2\repository\jakarta\interceptor\jakarta.interceptor-api\2.2.0\jakarta.interceptor-api-2.2.0.jar;C:\Users\azhar\.m2\repository\jakarta\inject\jakarta.inject-api\2.0.1\jakarta.inject-api-2.0.1.jar;C:\Users\azhar\.m2\repository\io\smallrye\common\smallrye-common-os\2.5.0\smallrye-common-os-2.5.0.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-ide-launcher\3.13.3\quarkus-ide-launcher-3.13.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-development-mode-spi\3.13.3\quarkus-development-mode-spi-3.13.3.jar;C:\Users\azhar\.m2\repository\io\smallrye\config\smallrye-config\3.9.1\smallrye-config-3.9.1.jar;C:\Users\azhar\.m2\repository\io\smallrye\config\smallrye-config-core\3.9.1\smallrye-config-core-3.9.1.jar;C:\Users\azhar\.m2\repository\io\smallrye\common\smallrye-common-classloader\2.5.0\smallrye-common-classloader-2.5.0.jar;C:\Users\azhar\.m2\repository\io\smallrye\config\smallrye-config-common\3.9.1\smallrye-config-common-3.9.1.jar;C:\Users\azhar\.m2\repository\org\jboss\logging\jboss-logging\3.6.0.Final\jboss-logging-3.6.0.Final.jar;C:\Users\azhar\.m2\repository\org\jboss\logmanager\jboss-logmanager\3.0.6.Final\jboss-logmanager-3.0.6.Final.jar;C:\Users\azhar\.m2\repository\io\smallrye\common\smallrye-common-constraint\2.5.0\smallrye-common-constraint-2.5.0.jar;C:\Users\azhar\.m2\repository\io\smallrye\common\smallrye-common-cpu\2.5.0\smallrye-common-cpu-2.5.0.jar;C:\Users\azhar\.m2\repository\io\smallrye\common\smallrye-common-expression\2.5.0\smallrye-common-expression-2.5.0.jar;C:\Users\azhar\.m2\repository\io\smallrye\common\smallrye-common-function\2.5.0\smallrye-common-function-2.5.0.jar;C:\Users\azhar\.m2\repository\io\smallrye\common\smallrye-common-net\2.5.0\smallrye-common-net-2.5.0.jar;C:\Users\azhar\.m2\repository\io\smallrye\common\smallrye-common-ref\2.5.0\smallrye-common-ref-2.5.0.jar;C:\Users\azhar\.m2\repository\jakarta\json\jakarta.json-api\2.1.3\jakarta.json-api-2.1.3.jar;C:\Users\azhar\.m2\repository\org\jboss\logging\jboss-logging-annotations\3.0.0.Final\jboss-logging-annotations-3.0.0.Final.jar;C:\Users\azhar\.m2\repository\org\jboss\threads\jboss-threads\3.6.1.Final\jboss-threads-3.6.1.Final.jar;C:\Users\azhar\.m2\repository\org\slf4j\slf4j-api\2.0.6\slf4j-api-2.0.6.jar;C:\Users\azhar\.m2\repository\org\jboss\slf4j\slf4j-jboss-logmanager\2.0.0.Final\slf4j-jboss-logmanager-2.0.0.Final.jar;C:\Users\azhar\.m2\repository\org\wildfly\common\wildfly-common\1.7.0.Final\wildfly-common-1.7.0.Final.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-bootstrap-runner\3.13.3\quarkus-bootstrap-runner-3.13.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-fs-util\0.0.10\quarkus-fs-util-0.0.10.jar;C:\Users\azhar\.m2\repository\org\jboss\marshalling\jboss-marshalling\2.1.4.SP1\jboss-marshalling-2.1.4.SP1.jar;C:\Users\azhar\.m2\repository\io\rest-assured\rest-assured\5.5.0\rest-assured-5.5.0.jar;C:\Users\azhar\.m2\repository\org\apache\groovy\groovy\4.0.22\groovy-4.0.22.jar;C:\Users\azhar\.m2\repository\org\apache\groovy\groovy-xml\4.0.22\groovy-xml-4.0.22.jar;C:\Users\azhar\.m2\repository\org\apache\httpcomponents\httpclient\4.5.14\httpclient-4.5.14.jar;C:\Users\azhar\.m2\repository\org\apache\httpcomponents\httpcore\4.4.16\httpcore-4.4.16.jar;C:\Users\azhar\.m2\repository\commons-codec\commons-codec\1.17.1\commons-codec-1.17.1.jar;C:\Users\azhar\.m2\repository\org\apache\httpcomponents\httpmime\4.5.14\httpmime-4.5.14.jar;C:\Users\azhar\.m2\repository\org\hamcrest\hamcrest\2.2\hamcrest-2.2.jar;C:\Users\azhar\.m2\repository\org\ccil\cowan\tagsoup\tagsoup\1.2.1\tagsoup-1.2.1.jar;C:\Users\azhar\.m2\repository\io\rest-assured\json-path\5.5.0\json-path-5.5.0.jar;C:\Users\azhar\.m2\repository\org\apache\groovy\groovy-json\4.0.22\groovy-json-4.0.22.jar;C:\Users\azhar\.m2\repository\io\rest-assured\rest-assured-common\5.5.0\rest-assured-common-5.5.0.jar;C:\Users\azhar\.m2\repository\io\rest-assured\xml-path\5.5.0\xml-path-5.5.0.jar;C:\Users\azhar\.m2\repository\org\apache\commons\commons-lang3\3.14.0\commons-lang3-3.14.0.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-junit5-mockito\3.13.3\quarkus-junit5-mockito-3.13.3.jar;C:\Users\azhar\.m2\repository\org\mockito\mockito-junit-jupiter\5.12.0\mockito-junit-jupiter-5.12.0.jar;C:\Users\azhar\.m2\repository\org\mockito\mockito-core\5.12.0\mockito-core-5.12.0.jar;C:\Users\azhar\.m2\repository\net\bytebuddy\byte-buddy-agent\1.14.15\byte-buddy-agent-1.14.15.jar;C:\Users\azhar\.m2\repository\org\objenesis\objenesis\3.3\objenesis-3.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-junit5-mockito-config\3.13.3\quarkus-junit5-mockito-config-3.13.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-arc-deployment\3.13.3\quarkus-arc-deployment-3.13.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-smallrye-context-propagation-spi\3.13.3\quarkus-smallrye-context-propagation-spi-3.13.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-vertx-http-dev-ui-spi\3.13.3\quarkus-vertx-http-dev-ui-spi-3.13.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\arc\arc-processor\3.13.3\arc-processor-3.13.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-arc-test-supplement\3.13.3\quarkus-arc-test-supplement-3.13.3.jar;C:\Users\azhar\.m2\repository\org\mockito\mockito-subclass\5.12.0\mockito-subclass-5.12.0.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-mutiny\3.13.3\quarkus-mutiny-3.13.3.jar;C:\Users\azhar\.m2\repository\io\smallrye\reactive\mutiny\2.6.2\mutiny-2.6.2.jar;C:\Users\azhar\.m2\repository\io\smallrye\common\smallrye-common-annotation\2.5.0\smallrye-common-annotation-2.5.0.jar;C:\Users\azhar\.m2\repository\org\jctools\jctools-core\4.0.5\jctools-core-4.0.5.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-smallrye-context-propagation\3.13.3\quarkus-smallrye-context-propagation-3.13.3.jar;C:\Users\azhar\.m2\repository\io\smallrye\smallrye-context-propagation\2.1.2\smallrye-context-propagation-2.1.2.jar;C:\Users\azhar\.m2\repository\io\smallrye\smallrye-context-propagation-api\2.1.2\smallrye-context-propagation-api-2.1.2.jar;C:\Users\azhar\.m2\repository\io\smallrye\smallrye-context-propagation-storage\2.1.2\smallrye-context-propagation-storage-2.1.2.jar;C:\Users\azhar\.m2\repository\io\smallrye\reactive\mutiny-smallrye-context-propagation\2.6.2\mutiny-smallrye-context-propagation-2.6.2.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-test-h2\3.13.3\quarkus-test-h2-3.13.3.jar;C:\Users\azhar\.m2\repository\com\h2database\h2\2.2.224\h2-2.2.224.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-jdbc-h2\3.13.3\quarkus-jdbc-h2-3.13.3.jar;C:\Users\azhar\.m2\repository\org\locationtech\jts\jts-core\1.17.0\jts-core-1.17.0.jar;C:\Users\azhar\.m2\repository\org\testcontainers\postgresql\1.19.8\postgresql-1.19.8.jar;C:\Users\azhar\.m2\repository\org\testcontainers\jdbc\1.19.8\jdbc-1.19.8.jar;C:\Users\azhar\.m2\repository\org\testcontainers\database-commons\1.19.8\database-commons-1.19.8.jar;C:\Users\azhar\.m2\repository\org\testcontainers\junit-jupiter\1.19.8\junit-jupiter-1.19.8.jar;C:\Users\azhar\.m2\repository\org\testcontainers\testcontainers\1.19.8\testcontainers-1.19.8.jar;C:\Users\azhar\.m2\repository\junit\junit\4.13.2\junit-4.13.2.jar;C:\Users\azhar\.m2\repository\org\apache\commons\commons-compress\1.26.2\commons-compress-1.26.2.jar;C:\Users\azhar\.m2\repository\org\rnorth\duct-tape\duct-tape\1.0.8\duct-tape-1.0.8.jar;C:\Users\azhar\.m2\repository\org\jetbrains\annotations\24.1.0\annotations-24.1.0.jar;C:\Users\azhar\.m2\repository\com\github\docker-java\docker-java-api\3.3.6\docker-java-api-3.3.6.jar;C:\Users\azhar\.m2\repository\com\github\docker-java\docker-java-transport-zerodep\3.3.6\docker-java-transport-zerodep-3.3.6.jar;C:\Users\azhar\.m2\repository\com\github\docker-java\docker-java-transport\3.3.6\docker-java-transport-3.3.6.jar;C:\Users\azhar\.m2\repository\net\java\dev\jna\jna\5.8.0\jna-5.8.0.jar;C:\Users\azhar\.m2\repository\io\quarkiverse\openapi\generator\quarkus-openapi-generator-server\2.4.7\quarkus-openapi-generator-server-2.4.7.jar;C:\Users\azhar\.m2\repository\io\apicurio\apicurio-codegen\1.1.1.Final\apicurio-codegen-1.1.1.Final.jar;C:\Users\azhar\.m2\repository\io\apicurio\apicurio-data-models\2.0.4\apicurio-data-models-2.0.4.jar;C:\Users\azhar\.m2\repository\commons-lang\commons-lang\2.6\commons-lang-2.6.jar;C:\Users\azhar\.m2\repository\org\apache\commons\commons-pool2\2.12.0\commons-pool2-2.12.0.jar;C:\Users\azhar\.m2\repository\com\fasterxml\jackson\core\jackson-annotations\2.17.2\jackson-annotations-2.17.2.jar;C:\Users\azhar\.m2\repository\com\fasterxml\jackson\core\jackson-core\2.17.2\jackson-core-2.17.2.jar;C:\Users\azhar\.m2\repository\com\fasterxml\jackson\core\jackson-databind\2.17.2\jackson-databind-2.17.2.jar;C:\Users\azhar\.m2\repository\com\fasterxml\jackson\dataformat\jackson-dataformat-yaml\2.17.2\jackson-dataformat-yaml-2.17.2.jar;C:\Users\azhar\.m2\repository\org\yaml\snakeyaml\2.2\snakeyaml-2.2.jar;C:\Users\azhar\.m2\repository\org\json\json\20231013\json-20231013.jar;C:\Users\azhar\.m2\repository\org\jboss\forge\roaster\roaster-api\2.28.0.Final\roaster-api-2.28.0.Final.jar;C:\Users\azhar\.m2\repository\org\jboss\forge\roaster\roaster-jdt\2.28.0.Final\roaster-jdt-2.28.0.Final.jar;C:\Users\azhar\.m2\repository\org\commonmark\commonmark\0.21.0\commonmark-0.21.0.jar;C:\Users\azhar\.m2\repository\org\jsonschema2pojo\jsonschema2pojo-core\1.2.1\jsonschema2pojo-core-1.2.1.jar;C:\Users\azhar\.m2\repository\javax\json\bind\javax.json.bind-api\1.0\javax.json.bind-api-1.0.jar;C:\Users\azhar\.m2\repository\jakarta\json\bind\jakarta.json.bind-api\3.0.1\jakarta.json.bind-api-3.0.1.jar;C:\Users\azhar\.m2\repository\com\google\code\javaparser\javaparser\1.0.11\javaparser-1.0.11.jar;C:\Users\azhar\.m2\repository\com\google\code\gson\gson\2.11.0\gson-2.11.0.jar;C:\Users\azhar\.m2\repository\com\google\code\findbugs\jsr305\3.0.2\jsr305-3.0.2.jar;C:\Users\azhar\.m2\repository\javax\validation\validation-api\2.0.1.Final\validation-api-2.0.1.Final.jar;C:\Users\azhar\.m2\repository\jakarta\validation\jakarta.validation-api\3.0.2\jakarta.validation-api-3.0.2.jar;C:\Users\azhar\.m2\repository\joda-time\joda-time\2.12.2\joda-time-2.12.2.jar;C:\Users\azhar\.m2\repository\com\google\code\findbugs\annotations\1.3.9\annotations-1.3.9.jar;C:\Users\azhar\.m2\repository\com\sun\codemodel\codemodel\2.6\codemodel-2.6.jar;C:\Users\azhar\.m2\repository\jakarta\ws\rs\jakarta.ws.rs-api\3.1.0\jakarta.ws.rs-api-3.1.0.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-smallrye-openapi\3.13.3\quarkus-smallrye-openapi-3.13.3.jar;C:\Users\azhar\.m2\repository\io\smallrye\smallrye-open-api-core\3.10.0\smallrye-open-api-core-3.10.0.jar;C:\Users\azhar\.m2\repository\org\eclipse\microprofile\openapi\microprofile-openapi-api\3.1.1\microprofile-openapi-api-3.1.1.jar;C:\Users\azhar\.m2\repository\org\eclipse\microprofile\config\microprofile-config-api\3.1\microprofile-config-api-3.1.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-vertx-http\3.13.3\quarkus-vertx-http-3.13.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-security-runtime-spi\3.13.3\quarkus-security-runtime-spi-3.13.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-tls-registry\3.13.3\quarkus-tls-registry-3.13.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-credentials\3.13.3\quarkus-credentials-3.13.3.jar;C:\Users\azhar\.m2\repository\io\smallrye\common\smallrye-common-vertx-context\2.5.0\smallrye-common-vertx-context-2.5.0.jar;C:\Users\azhar\.m2\repository\io\quarkus\security\quarkus-security\2.1.0\quarkus-security-2.1.0.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-vertx\3.13.3\quarkus-vertx-3.13.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-netty\3.13.3\quarkus-netty-3.13.3.jar;C:\Users\azhar\.m2\repository\io\netty\netty-codec\4.1.111.Final\netty-codec-4.1.111.Final.jar;C:\Users\azhar\.m2\repository\com\aayushatharva\brotli4j\brotli4j\1.16.0\brotli4j-1.16.0.jar;C:\Users\azhar\.m2\repository\com\aayushatharva\brotli4j\service\1.16.0\service-1.16.0.jar;C:\Users\azhar\.m2\repository\com\aayushatharva\brotli4j\native-windows-x86_64\1.16.0\native-windows-x86_64-1.16.0.jar;C:\Users\azhar\.m2\repository\io\netty\netty-codec-haproxy\4.1.111.Final\netty-codec-haproxy-4.1.111.Final.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-vertx-latebound-mdc-provider\3.13.3\quarkus-vertx-latebound-mdc-provider-3.13.3.jar;C:\Users\azhar\.m2\repository\io\smallrye\smallrye-fault-tolerance-vertx\6.3.0\smallrye-fault-tolerance-vertx-6.3.0.jar;C:\Users\azhar\.m2\repository\io\smallrye\reactive\smallrye-mutiny-vertx-web\3.14.0\smallrye-mutiny-vertx-web-3.14.0.jar;C:\Users\azhar\.m2\repository\io\smallrye\reactive\smallrye-mutiny-vertx-web-common\3.14.0\smallrye-mutiny-vertx-web-common-3.14.0.jar;C:\Users\azhar\.m2\repository\io\smallrye\reactive\smallrye-mutiny-vertx-auth-common\3.14.0\smallrye-mutiny-vertx-auth-common-3.14.0.jar;C:\Users\azhar\.m2\repository\io\smallrye\reactive\smallrye-mutiny-vertx-bridge-common\3.14.0\smallrye-mutiny-vertx-bridge-common-3.14.0.jar;C:\Users\azhar\.m2\repository\io\smallrye\reactive\smallrye-mutiny-vertx-uri-template\3.14.0\smallrye-mutiny-vertx-uri-template-3.14.0.jar;C:\Users\azhar\.m2\repository\io\vertx\vertx-uri-template\4.5.9\vertx-uri-template-4.5.9.jar;C:\Users\azhar\.m2\repository\io\vertx\vertx-web\4.5.9\vertx-web-4.5.9.jar;C:\Users\azhar\.m2\repository\io\vertx\vertx-web-common\4.5.9\vertx-web-common-4.5.9.jar;C:\Users\azhar\.m2\repository\io\vertx\vertx-auth-common\4.5.9\vertx-auth-common-4.5.9.jar;C:\Users\azhar\.m2\repository\io\vertx\vertx-bridge-common\4.5.9\vertx-bridge-common-4.5.9.jar;C:\Users\azhar\.m2\repository\io\github\crac\org-crac\0.1.3\org-crac-0.1.3.jar;C:\Users\azhar\.m2\repository\io\quarkus\quarkus-swagger-ui\3.13.3\quarkus-swagger-ui-3.13.3.jar;"/>
+    <property name="sun.cpu.endian" value="little"/>
+    <property name="vertx.disableWebsockets" value="true"/>
+    <property name="user.home" value="C:\Users\azhar"/>
+    <property name="user.language" value="en"/>
+    <property name="jboss.log-version" value="false"/>
+    <property name="mp.openapi.extensions.smallrye.defaultPrimitivesConsumes" value="text/plain"/>
+    <property name="java.specification.vendor" value="Oracle Corporation"/>
+    <property name="io.netty.allocator.maxOrder" value="3"/>
+    <property name="java.version.date" value="2024-01-16"/>
+    <property name="java.home" value="C:\Program Files\Java\jdk-17.0.10"/>
+    <property name="file.separator" value="\"/>
+    <property name="basedir" value="C:\Users\azhar\Downloads\hackathon-java-assignment-20260330T034550Z-3-001\hackathon-java-assignment\hackathon-java-assignment"/>
+    <property name="java.vm.compressedOopsMode" value="Zero based"/>
+    <property name="line.separator" value="&#10;"/>
+    <property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+    <property name="java.specification.name" value="Java Platform API Specification"/>
+    <property name="surefire.real.class.path" value="C:\Users\azhar\AppData\Local\Temp\surefire4536859641001600185\surefirebooter-20260330195056336_3.jar"/>
+    <property name="mp.openapi.extensions.smallrye.defaultStreamingConsumes" value="application/octet-stream"/>
+    <property name="user.script" value=""/>
+    <property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+    <property name="mp.openapi.extensions.smallrye.defaultPrimitivesProduces" value="text/plain"/>
+    <property name="java.runtime.version" value="17.0.10+11-LTS-240"/>
+    <property name="user.name" value="azhar"/>
+    <property name="path.separator" value=";"/>
+    <property name="os.version" value="10.0"/>
+    <property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+    <property name="file.encoding" value="Cp1252"/>
+    <property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+    <property name="localRepository" value="C:\Users\azhar\.m2\repository"/>
+    <property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+    <property name="java.io.tmpdir" value="C:\Users\azhar\AppData\Local\Temp\"/>
+    <property name="quarkus.log.file.path" value="target\quarkus.log"/>
+    <property name="java.version" value="17.0.10"/>
+    <property name="mp.openapi.extensions.smallrye.defaultStreamingProduces" value="application/octet-stream"/>
+    <property name="java.util.concurrent.ForkJoinPool.common.threadFactory" value="io.quarkus.bootstrap.forkjoin.QuarkusForkJoinWorkerThreadFactory"/>
+    <property name="user.dir" value="C:\Users\azhar\Downloads\hackathon-java-assignment-20260330T034550Z-3-001\hackathon-java-assignment\hackathon-java-assignment"/>
+    <property name="os.arch" value="amd64"/>
+    <property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+    <property name="vertx.disableDnsResolver" value="true"/>
+    <property name="sun.os.patch.level" value=""/>
+    <property name="native.encoding" value="Cp1252"/>
+    <property name="java.util.logging.manager" value="org.jboss.logmanager.LogManager"/>
+    <property name="java.library.path" value="C:\Program Files\Java\jdk-17.0.10\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\Common Files\Oracle\Java\javapath;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;&quot;C:\WINDOWS\System32\OpenSSH\;C:\Program Files\Java\jdk-17\bin;&quot;;C:\Program Files\Git\cmd;C:\Program Files\Git\bin;C:\Software\mongodb\bin;C:\Software\mongosh-1.6.0-shell\bin;C:\Software\mongosh-1.6.0-compass\bin;C:\Program Files\Java\jdk-17.0.10\bin;C:\Software\apache-maven-3.8.7\bin;C:\Program Files\nodejs\;;C:\WINDOWS\System32\OpenSSH\;&quot;C:\Program Files\Java\jdk-17.0.10\bin;&quot;;C:\Program Files\MySQL\MySQL Shell 8.0\bin\;C:\Users\azhar\AppData\Local\Microsoft\WindowsApps;C:\Users\azhar\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\azhar\AppData\Roaming\npm;C:\Users\azhar\AppData\Local\GitHubDesktop\bin;C:\Users\azhar\AppData\Local\Programs\Windsurf\bin;."/>
+    <property name="java.vm.info" value="mixed mode, sharing"/>
+    <property name="java.vendor" value="Oracle Corporation"/>
+    <property name="vertx.disableTCCL" value="true"/>
+    <property name="java.vm.version" value="17.0.10+11-LTS-240"/>
+    <property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+    <property name="io.netty.machineId" value="fc:50:97:60:b0:74:ec:08"/>
+    <property name="java.class.version" value="61.0"/>
+    <property name="mp.openapi.extensions.smallrye.defaultConsumes" value="application/json"/>
+  </properties>
+  <testcase name="testCannotReplaceArchivedWarehouse" classname="com.fulfilment.application.monolith.warehouses.domain.usecases.ReplaceWarehouseUseCaseTest" time="0.06">
+    <system-out><![CDATA[2026-03-30 19:51:19,269 DEBUG [org.hib.res.jdb.int.LogicalConnectionManagedImpl] (main) `hibernate.connection.provider_disables_autocommit` was enabled.  This setting should only be enabled when you are certain that the Connections given to Hibernate by the ConnectionProvider have auto-commit disabled.  Enabling this setting when the Connections do not have auto-commit disabled will lead to Hibernate executing SQL operations outside of any JDBC/SQL transaction.
+2026-03-30 19:51:19,269 DEBUG [org.hib.res.tra.bac.jta.int.JtaTransactionCoordinatorImpl] (main) Hibernate RegisteredSynchronization successfully registered with JTA platform
+2026-03-30 19:51:19,270 DEBUG [org.hib.cac.int.TimestampsCacheEnabledImpl] (main) Pre-invalidating space [warehouse], timestamp: 1774880539270
+2026-03-30 19:51:19,270 DEBUG [org.hib.orm.sql.ast.create] (main) Created new SQL alias : dw1_0
+2026-03-30 19:51:19,271 DEBUG [org.hib.orm.sql.ast.create] (main) Registration of TableGroup [StandardTableGroup(com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse(443742242085000))] with identifierForTableGroup [com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse] for NavigablePath [com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse] 
+2026-03-30 19:51:19,271 DEBUG [org.hib.SQL] (main) 
+    &amp#27;[34mdelete&amp#27;[0m 
+    &amp#27;[34mfrom&amp#27;[0m
+        warehouse dw1_0
+&amp#27;[35m[Hibernate]&amp#27;[0m 
+    &amp#27;[34mdelete&amp#27;[0m 
+    &amp#27;[34mfrom&amp#27;[0m
+        warehouse dw1_0
+2026-03-30 19:51:19,272 DEBUG [org.hib.eng.tra.int.TransactionImpl] (main) On TransactionImpl creation, JpaCompliance#isJpaTransactionComplianceEnabled == false
+2026-03-30 19:51:19,272 DEBUG [org.hib.res.jdb.int.LogicalConnectionManagedImpl] (main) Initiating JDBC connection release from beforeTransactionCompletion
+2026-03-30 19:51:19,273 DEBUG [org.hib.res.jdb.int.LogicalConnectionManagedImpl] (main) Initiating JDBC connection release from afterTransaction
+2026-03-30 19:51:19,274 DEBUG [org.hib.cac.int.TimestampsCacheEnabledImpl] (main) Invalidating space [warehouse], timestamp: 1774880479274
+2026-03-30 19:51:19,274 DEBUG [org.hib.res.jdb.int.LogicalConnectionManagedImpl] (main) `hibernate.connection.provider_disables_autocommit` was enabled.  This setting should only be enabled when you are certain that the Connections given to Hibernate by the ConnectionProvider have auto-commit disabled.  Enabling this setting when the Connections do not have auto-commit disabled will lead to Hibernate executing SQL operations outside of any JDBC/SQL transaction.
+2026-03-30 19:51:19,274 DEBUG [org.hib.res.tra.bac.jta.int.JtaTransactionCoordinatorImpl] (main) Hibernate RegisteredSynchronization successfully registered with JTA platform
+2026-03-30 19:51:19,275 DEBUG [org.hib.eve.int.AbstractSaveEventListener] (main) Generated identifier: 12, using strategy: org.hibernate.id.enhanced.SequenceStyleGenerator
+2026-03-30 19:51:19,276 DEBUG [org.hib.eve.int.AbstractFlushingEventListener] (main) Processing flush-time cascades
+2026-03-30 19:51:19,276 DEBUG [org.hib.eve.int.AbstractFlushingEventListener] (main) Dirty checking collections
+2026-03-30 19:51:19,276 DEBUG [org.hib.eve.int.AbstractFlushingEventListener] (main) Flushed: 1 insertions, 0 updates, 0 deletions to 1 objects
+2026-03-30 19:51:19,277 DEBUG [org.hib.eve.int.AbstractFlushingEventListener] (main) Flushed: 0 (re)creations, 0 updates, 0 removals to 0 collections
+2026-03-30 19:51:19,277 DEBUG [org.hib.int.uti.EntityPrinter] (main) Listing entities:
+2026-03-30 19:51:19,278 DEBUG [org.hib.int.uti.EntityPrinter] (main) com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse{archivedAt=null, createdAt=2026-03-30T19:51:19.274823800, businessUnitCode=REPLACE-TEST-002, location=AMSTERDAM-001, id=12, stock=40, version=0, capacity=80}
+2026-03-30 19:51:19,279 DEBUG [org.hib.SQL] (main) 
+    &amp#27;[34minsert&amp#27;[0m 
+    &amp#27;[34minto&amp#27;[0m
+        warehouse
+        (archivedAt, businessUnitCode, capacity, createdAt, location, stock, version, id) 
+    &amp#27;[34mvalues&amp#27;[0m
+        (?, ?, ?, ?, ?, ?, ?, ?)
+&amp#27;[35m[Hibernate]&amp#27;[0m 
+    &amp#27;[34minsert&amp#27;[0m 
+    &amp#27;[34minto&amp#27;[0m
+        warehouse
+        (archivedAt, businessUnitCode, capacity, createdAt, location, stock, version, id) 
+    &amp#27;[34mvalues&amp#27;[0m
+        (?, ?, ?, ?, ?, ?, ?, ?)
+2026-03-30 19:51:19,281 DEBUG [org.hib.cac.int.TimestampsCacheEnabledImpl] (main) Pre-invalidating space [warehouse], timestamp: 1774880539281
+2026-03-30 19:51:19,282 DEBUG [org.hib.eng.tra.int.TransactionImpl] (main) On TransactionImpl creation, JpaCompliance#isJpaTransactionComplianceEnabled == false
+2026-03-30 19:51:19,282 DEBUG [org.hib.res.jdb.int.LogicalConnectionManagedImpl] (main) Initiating JDBC connection release from beforeTransactionCompletion
+2026-03-30 19:51:19,283 DEBUG [org.hib.res.tra.int.SynchronizationRegistryStandardImpl] (main) Clearing local Synchronizations
+2026-03-30 19:51:19,284 DEBUG [org.hib.res.jdb.int.LogicalConnectionManagedImpl] (main) Initiating JDBC connection release from afterTransaction
+2026-03-30 19:51:19,284 DEBUG [org.hib.cac.int.TimestampsCacheEnabledImpl] (main) Invalidating space [warehouse], timestamp: 1774880479284
+2026-03-30 19:51:19,285 DEBUG [org.hib.res.jdb.int.LogicalConnectionManagedImpl] (main) `hibernate.connection.provider_disables_autocommit` was enabled.  This setting should only be enabled when you are certain that the Connections given to Hibernate by the ConnectionProvider have auto-commit disabled.  Enabling this setting when the Connections do not have auto-commit disabled will lead to Hibernate executing SQL operations outside of any JDBC/SQL transaction.
+2026-03-30 19:51:19,285 DEBUG [org.hib.res.tra.bac.jta.int.JtaTransactionCoordinatorImpl] (main) Hibernate RegisteredSynchronization successfully registered with JTA platform
+2026-03-30 19:51:19,287 DEBUG [org.hib.orm.sql.exec] (main) Skipping reading Query result cache data: cache-enabled = true, cache-mode = NORMAL
+2026-03-30 19:51:19,288 DEBUG [org.hib.orm.results] (main) Initializer list:
+	  com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse(443742398031100) -> EntityResultInitializer(com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse(443742398031100))@1329066725 (SingleTableEntityPersister(com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse))
+
+2026-03-30 19:51:19,288 DEBUG [org.hib.SQL] (main) 
+    &amp#27;[34mselect&amp#27;[0m
+        dw1_0.id,
+        dw1_0.archivedAt,
+        dw1_0.businessUnitCode,
+        dw1_0.capacity,
+        dw1_0.createdAt,
+        dw1_0.location,
+        dw1_0.stock,
+        dw1_0.version 
+    &amp#27;[34mfrom&amp#27;[0m
+        warehouse dw1_0 
+    &amp#27;[34mwhere&amp#27;[0m
+        dw1_0.businessUnitCode=? 
+    &amp#27;[34mfetch&amp#27;[0m
+        first ? &amp#27;[34mrows&amp#27;[0m &amp#27;[34monly&amp#27;[0m
+&amp#27;[35m[Hibernate]&amp#27;[0m 
+    &amp#27;[34mselect&amp#27;[0m
+        dw1_0.id,
+        dw1_0.archivedAt,
+        dw1_0.businessUnitCode,
+        dw1_0.capacity,
+        dw1_0.createdAt,
+        dw1_0.location,
+        dw1_0.stock,
+        dw1_0.version 
+    &amp#27;[34mfrom&amp#27;[0m
+        warehouse dw1_0 
+    &amp#27;[34mwhere&amp#27;[0m
+        dw1_0.businessUnitCode=? 
+    &amp#27;[34mfetch&amp#27;[0m
+        first ? &amp#27;[34mrows&amp#27;[0m &amp#27;[34monly&amp#27;[0m
+2026-03-30 19:51:19,290 DEBUG [org.hib.orm.results] (main) Extracted JDBC value [0] - [12]
+2026-03-30 19:51:19,291 DEBUG [org.hib.orm.res.loa.entity] (main) (EntityResultInitializer) Hydrated EntityKey (com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse(443742398031100)): 12
+2026-03-30 19:51:19,293 DEBUG [org.hib.orm.res.loa.entity] (main) (EntityResultInitializer) Created new entity instance [com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse(443742398031100)#12] : 1762966346
+2026-03-30 19:51:19,293 DEBUG [org.hib.orm.results] (main) Extracted JDBC value [1] - [null]
+2026-03-30 19:51:19,294 DEBUG [org.hib.orm.results] (main) Extracted JDBC value [2] - [REPLACE-TEST-002]
+2026-03-30 19:51:19,295 DEBUG [org.hib.orm.results] (main) Extracted JDBC value [3] - [80]
+2026-03-30 19:51:19,297 DEBUG [org.hib.orm.results] (main) Extracted JDBC value [4] - [2026-03-30T19:51:19.274824]
+2026-03-30 19:51:19,298 DEBUG [org.hib.orm.results] (main) Extracted JDBC value [5] - [AMSTERDAM-001]
+2026-03-30 19:51:19,298 DEBUG [org.hib.orm.results] (main) Extracted JDBC value [6] - [40]
+2026-03-30 19:51:19,299 DEBUG [org.hib.orm.results] (main) Extracted JDBC value [7] - [0]
+2026-03-30 19:51:19,300 DEBUG [org.hib.orm.results] (main) Extracted JDBC value [7] - [0]
+2026-03-30 19:51:19,301 DEBUG [org.hib.orm.res.loa.entity] (main) (EntityResultInitializer) Done materializing entityInstance : com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse(443742398031100)#12
+2026-03-30 19:51:19,301 DEBUG [org.hib.orm.res.loading] (main) Calling top-level assembler (0 / 1) : org.hibernate.sql.results.graph.entity.internal.EntityAssembler@5f4491b9
+2026-03-30 19:51:19,302 DEBUG [org.hib.orm.res.loa.entity] (main) (ENTITYRESULTINITIALIZER) Adding entityInstance to second-level cache: com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse(443742398031100)#12
+2026-03-30 19:51:19,303 DEBUG [org.hib.eve.int.AbstractFlushingEventListener] (main) Processing flush-time cascades
+2026-03-30 19:51:19,304 DEBUG [org.hib.eve.int.AbstractFlushingEventListener] (main) Dirty checking collections
+2026-03-30 19:51:19,305 DEBUG [org.hib.eve.int.AbstractFlushingEventListener] (main) Flushed: 0 insertions, 1 updates, 0 deletions to 1 objects
+2026-03-30 19:51:19,305 DEBUG [org.hib.eve.int.AbstractFlushingEventListener] (main) Flushed: 0 (re)creations, 0 updates, 0 removals to 0 collections
+2026-03-30 19:51:19,306 DEBUG [org.hib.int.uti.EntityPrinter] (main) Listing entities:
+2026-03-30 19:51:19,306 DEBUG [org.hib.int.uti.EntityPrinter] (main) com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse{archivedAt=2026-03-30T19:51:19.285479, createdAt=2026-03-30T19:51:19.274824, businessUnitCode=REPLACE-TEST-002, location=AMSTERDAM-001, id=12, stock=40, version=0, capacity=80}
+2026-03-30 19:51:19,307 DEBUG [org.hib.eng.spi.ActionQueue] (main) Changes must be flushed to space: warehouse
+2026-03-30 19:51:19,308 DEBUG [org.hib.SQL] (main) 
+    &amp#27;[34mupdate&amp#27;[0m
+        warehouse 
+    &amp#27;[34mset&amp#27;[0m
+        archivedAt=?,
+        businessUnitCode=?,
+        capacity=?,
+        createdAt=?,
+        location=?,
+        stock=?,
+        version=? 
+    &amp#27;[34mwhere&amp#27;[0m
+        id=? 
+        &amp#27;[34mand&amp#27;[0m version=?
+&amp#27;[35m[Hibernate]&amp#27;[0m 
+    &amp#27;[34mupdate&amp#27;[0m
+        warehouse 
+    &amp#27;[34mset&amp#27;[0m
+        archivedAt=?,
+        businessUnitCode=?,
+        capacity=?,
+        createdAt=?,
+        location=?,
+        stock=?,
+        version=? 
+    &amp#27;[34mwhere&amp#27;[0m
+        id=? 
+        &amp#27;[34mand&amp#27;[0m version=?
+2026-03-30 19:51:19,309 DEBUG [org.hib.cac.int.TimestampsCacheEnabledImpl] (main) Pre-invalidating space [warehouse], timestamp: 1774880539309
+2026-03-30 19:51:19,311 DEBUG [org.hib.orm.sql.exec] (main) Skipping reading Query result cache data: cache-enabled = true, cache-mode = NORMAL
+2026-03-30 19:51:19,312 DEBUG [org.hib.orm.results] (main) Initializer list:
+	  com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse(443742398031100) -> EntityResultInitializer(com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse(443742398031100))@1655867485 (SingleTableEntityPersister(com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse))
+
+2026-03-30 19:51:19,312 DEBUG [org.hib.SQL] (main) 
+    &amp#27;[34mselect&amp#27;[0m
+        dw1_0.id,
+        dw1_0.archivedAt,
+        dw1_0.businessUnitCode,
+        dw1_0.capacity,
+        dw1_0.createdAt,
+        dw1_0.location,
+        dw1_0.stock,
+        dw1_0.version 
+    &amp#27;[34mfrom&amp#27;[0m
+        warehouse dw1_0 
+    &amp#27;[34mwhere&amp#27;[0m
+        dw1_0.businessUnitCode=? 
+    &amp#27;[34mfetch&amp#27;[0m
+        first ? &amp#27;[34mrows&amp#27;[0m &amp#27;[34monly&amp#27;[0m
+&amp#27;[35m[Hibernate]&amp#27;[0m 
+    &amp#27;[34mselect&amp#27;[0m
+        dw1_0.id,
+        dw1_0.archivedAt,
+        dw1_0.businessUnitCode,
+        dw1_0.capacity,
+        dw1_0.createdAt,
+        dw1_0.location,
+        dw1_0.stock,
+        dw1_0.version 
+    &amp#27;[34mfrom&amp#27;[0m
+        warehouse dw1_0 
+    &amp#27;[34mwhere&amp#27;[0m
+        dw1_0.businessUnitCode=? 
+    &amp#27;[34mfetch&amp#27;[0m
+        first ? &amp#27;[34mrows&amp#27;[0m &amp#27;[34monly&amp#27;[0m
+2026-03-30 19:51:19,314 DEBUG [org.hib.orm.results] (main) Extracted JDBC value [0] - [12]
+2026-03-30 19:51:19,314 DEBUG [org.hib.orm.res.loa.entity] (main) (EntityResultInitializer) Hydrated EntityKey (com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse(443742398031100)): 12
+2026-03-30 19:51:19,315 DEBUG [org.hib.orm.res.loading] (main) Calling top-level assembler (0 / 1) : org.hibernate.sql.results.graph.entity.internal.EntityAssembler@f6776e2
+2026-03-30 19:51:19,317 DEBUG [org.hib.eve.int.AbstractFlushingEventListener] (main) Processing flush-time cascades
+2026-03-30 19:51:19,318 DEBUG [org.hib.eve.int.AbstractFlushingEventListener] (main) Dirty checking collections
+2026-03-30 19:51:19,319 DEBUG [org.hib.eve.int.AbstractFlushingEventListener] (main) Flushed: 0 insertions, 0 updates, 0 deletions to 1 objects
+2026-03-30 19:51:19,319 DEBUG [org.hib.eve.int.AbstractFlushingEventListener] (main) Flushed: 0 (re)creations, 0 updates, 0 removals to 0 collections
+2026-03-30 19:51:19,320 DEBUG [org.hib.int.uti.EntityPrinter] (main) Listing entities:
+2026-03-30 19:51:19,320 DEBUG [org.hib.int.uti.EntityPrinter] (main) com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse{archivedAt=2026-03-30T19:51:19.285479, createdAt=2026-03-30T19:51:19.274824, businessUnitCode=REPLACE-TEST-002, location=AMSTERDAM-001, id=12, stock=40, version=1, capacity=80}
+2026-03-30 19:51:19,322 DEBUG [org.hib.eng.tra.int.TransactionImpl] (main) On TransactionImpl creation, JpaCompliance#isJpaTransactionComplianceEnabled == false
+2026-03-30 19:51:19,323 DEBUG [org.hib.res.jdb.int.LogicalConnectionManagedImpl] (main) Initiating JDBC connection release from beforeTransactionCompletion
+2026-03-30 19:51:19,324 DEBUG [org.hib.res.tra.int.SynchronizationRegistryStandardImpl] (main) Clearing local Synchronizations
+2026-03-30 19:51:19,325 DEBUG [org.hib.res.jdb.int.LogicalConnectionManagedImpl] (main) Initiating JDBC connection release from afterTransaction
+2026-03-30 19:51:19,325 DEBUG [org.hib.cac.int.TimestampsCacheEnabledImpl] (main) Invalidating space [warehouse], timestamp: 1774880479325
+]]></system-out>
+  </testcase>
+  <testcase name="testCannotReplaceNonExistentWarehouse" classname="com.fulfilment.application.monolith.warehouses.domain.usecases.ReplaceWarehouseUseCaseTest" time="0.02">
+    <system-out><![CDATA[2026-03-30 19:51:19,331 DEBUG [org.hib.res.jdb.int.LogicalConnectionManagedImpl] (main) `hibernate.connection.provider_disables_autocommit` was enabled.  This setting should only be enabled when you are certain that the Connections given to Hibernate by the ConnectionProvider have auto-commit disabled.  Enabling this setting when the Connections do not have auto-commit disabled will lead to Hibernate executing SQL operations outside of any JDBC/SQL transaction.
+2026-03-30 19:51:19,332 DEBUG [org.hib.res.tra.bac.jta.int.JtaTransactionCoordinatorImpl] (main) Hibernate RegisteredSynchronization successfully registered with JTA platform
+2026-03-30 19:51:19,333 DEBUG [org.hib.cac.int.TimestampsCacheEnabledImpl] (main) Pre-invalidating space [warehouse], timestamp: 1774880539333
+2026-03-30 19:51:19,334 DEBUG [org.hib.orm.sql.ast.create] (main) Created new SQL alias : dw1_0
+2026-03-30 19:51:19,335 DEBUG [org.hib.orm.sql.ast.create] (main) Registration of TableGroup [StandardTableGroup(com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse(443742242085000))] with identifierForTableGroup [com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse] for NavigablePath [com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse] 
+2026-03-30 19:51:19,336 DEBUG [org.hib.SQL] (main) 
+    &amp#27;[34mdelete&amp#27;[0m 
+    &amp#27;[34mfrom&amp#27;[0m
+        warehouse dw1_0
+&amp#27;[35m[Hibernate]&amp#27;[0m 
+    &amp#27;[34mdelete&amp#27;[0m 
+    &amp#27;[34mfrom&amp#27;[0m
+        warehouse dw1_0
+2026-03-30 19:51:19,337 DEBUG [org.hib.eng.tra.int.TransactionImpl] (main) On TransactionImpl creation, JpaCompliance#isJpaTransactionComplianceEnabled == false
+2026-03-30 19:51:19,338 DEBUG [org.hib.res.jdb.int.LogicalConnectionManagedImpl] (main) Initiating JDBC connection release from beforeTransactionCompletion
+2026-03-30 19:51:19,338 DEBUG [org.hib.res.jdb.int.LogicalConnectionManagedImpl] (main) Initiating JDBC connection release from afterTransaction
+2026-03-30 19:51:19,340 DEBUG [org.hib.cac.int.TimestampsCacheEnabledImpl] (main) Invalidating space [warehouse], timestamp: 1774880479340
+2026-03-30 19:51:19,341 DEBUG [org.hib.res.jdb.int.LogicalConnectionManagedImpl] (main) `hibernate.connection.provider_disables_autocommit` was enabled.  This setting should only be enabled when you are certain that the Connections given to Hibernate by the ConnectionProvider have auto-commit disabled.  Enabling this setting when the Connections do not have auto-commit disabled will lead to Hibernate executing SQL operations outside of any JDBC/SQL transaction.
+2026-03-30 19:51:19,342 DEBUG [org.hib.res.tra.bac.jta.int.JtaTransactionCoordinatorImpl] (main) Hibernate RegisteredSynchronization successfully registered with JTA platform
+2026-03-30 19:51:19,343 DEBUG [org.hib.orm.sql.exec] (main) Skipping reading Query result cache data: cache-enabled = true, cache-mode = NORMAL
+2026-03-30 19:51:19,344 DEBUG [org.hib.orm.results] (main) Initializer list:
+	  com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse(443742398031100) -> EntityResultInitializer(com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse(443742398031100))@1131652163 (SingleTableEntityPersister(com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse))
+
+2026-03-30 19:51:19,344 DEBUG [org.hib.SQL] (main) 
+    &amp#27;[34mselect&amp#27;[0m
+        dw1_0.id,
+        dw1_0.archivedAt,
+        dw1_0.businessUnitCode,
+        dw1_0.capacity,
+        dw1_0.createdAt,
+        dw1_0.location,
+        dw1_0.stock,
+        dw1_0.version 
+    &amp#27;[34mfrom&amp#27;[0m
+        warehouse dw1_0 
+    &amp#27;[34mwhere&amp#27;[0m
+        dw1_0.businessUnitCode=? 
+    &amp#27;[34mfetch&amp#27;[0m
+        first ? &amp#27;[34mrows&amp#27;[0m &amp#27;[34monly&amp#27;[0m
+&amp#27;[35m[Hibernate]&amp#27;[0m 
+    &amp#27;[34mselect&amp#27;[0m
+        dw1_0.id,
+        dw1_0.archivedAt,
+        dw1_0.businessUnitCode,
+        dw1_0.capacity,
+        dw1_0.createdAt,
+        dw1_0.location,
+        dw1_0.stock,
+        dw1_0.version 
+    &amp#27;[34mfrom&amp#27;[0m
+        warehouse dw1_0 
+    &amp#27;[34mwhere&amp#27;[0m
+        dw1_0.businessUnitCode=? 
+    &amp#27;[34mfetch&amp#27;[0m
+        first ? &amp#27;[34mrows&amp#27;[0m &amp#27;[34monly&amp#27;[0m
+2026-03-30 19:51:19,346 DEBUG [org.hib.eng.tra.int.TransactionImpl] (main) On TransactionImpl creation, JpaCompliance#isJpaTransactionComplianceEnabled == false
+2026-03-30 19:51:19,347 DEBUG [org.hib.res.jdb.int.LogicalConnectionManagedImpl] (main) Initiating JDBC connection release from beforeTransactionCompletion
+2026-03-30 19:51:19,347 DEBUG [org.hib.res.jdb.int.LogicalConnectionManagedImpl] (main) Initiating JDBC connection release from afterTransaction
+]]></system-out>
+  </testcase>
+  <testcase name="testReplaceWarehouseSuccessfully" classname="com.fulfilment.application.monolith.warehouses.domain.usecases.ReplaceWarehouseUseCaseTest" time="0.047">
+    <system-out><![CDATA[2026-03-30 19:51:19,353 DEBUG [org.hib.res.jdb.int.LogicalConnectionManagedImpl] (main) `hibernate.connection.provider_disables_autocommit` was enabled.  This setting should only be enabled when you are certain that the Connections given to Hibernate by the ConnectionProvider have auto-commit disabled.  Enabling this setting when the Connections do not have auto-commit disabled will lead to Hibernate executing SQL operations outside of any JDBC/SQL transaction.
+2026-03-30 19:51:19,354 DEBUG [org.hib.res.tra.bac.jta.int.JtaTransactionCoordinatorImpl] (main) Hibernate RegisteredSynchronization successfully registered with JTA platform
+2026-03-30 19:51:19,355 DEBUG [org.hib.cac.int.TimestampsCacheEnabledImpl] (main) Pre-invalidating space [warehouse], timestamp: 1774880539355
+2026-03-30 19:51:19,355 DEBUG [org.hib.orm.sql.ast.create] (main) Created new SQL alias : dw1_0
+2026-03-30 19:51:19,356 DEBUG [org.hib.orm.sql.ast.create] (main) Registration of TableGroup [StandardTableGroup(com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse(443742242085000))] with identifierForTableGroup [com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse] for NavigablePath [com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse] 
+2026-03-30 19:51:19,357 DEBUG [org.hib.SQL] (main) 
+    &amp#27;[34mdelete&amp#27;[0m 
+    &amp#27;[34mfrom&amp#27;[0m
+        warehouse dw1_0
+&amp#27;[35m[Hibernate]&amp#27;[0m 
+    &amp#27;[34mdelete&amp#27;[0m 
+    &amp#27;[34mfrom&amp#27;[0m
+        warehouse dw1_0
+2026-03-30 19:51:19,358 DEBUG [org.hib.eng.tra.int.TransactionImpl] (main) On TransactionImpl creation, JpaCompliance#isJpaTransactionComplianceEnabled == false
+2026-03-30 19:51:19,359 DEBUG [org.hib.res.jdb.int.LogicalConnectionManagedImpl] (main) Initiating JDBC connection release from beforeTransactionCompletion
+2026-03-30 19:51:19,359 DEBUG [org.hib.res.jdb.int.LogicalConnectionManagedImpl] (main) Initiating JDBC connection release from afterTransaction
+2026-03-30 19:51:19,360 DEBUG [org.hib.cac.int.TimestampsCacheEnabledImpl] (main) Invalidating space [warehouse], timestamp: 1774880479360
+2026-03-30 19:51:19,361 DEBUG [org.hib.res.jdb.int.LogicalConnectionManagedImpl] (main) `hibernate.connection.provider_disables_autocommit` was enabled.  This setting should only be enabled when you are certain that the Connections given to Hibernate by the ConnectionProvider have auto-commit disabled.  Enabling this setting when the Connections do not have auto-commit disabled will lead to Hibernate executing SQL operations outside of any JDBC/SQL transaction.
+2026-03-30 19:51:19,361 DEBUG [org.hib.res.tra.bac.jta.int.JtaTransactionCoordinatorImpl] (main) Hibernate RegisteredSynchronization successfully registered with JTA platform
+2026-03-30 19:51:19,362 DEBUG [org.hib.eve.int.AbstractSaveEventListener] (main) Generated identifier: 13, using strategy: org.hibernate.id.enhanced.SequenceStyleGenerator
+2026-03-30 19:51:19,363 DEBUG [org.hib.eve.int.AbstractFlushingEventListener] (main) Processing flush-time cascades
+2026-03-30 19:51:19,363 DEBUG [org.hib.eve.int.AbstractFlushingEventListener] (main) Dirty checking collections
+2026-03-30 19:51:19,364 DEBUG [org.hib.eve.int.AbstractFlushingEventListener] (main) Flushed: 1 insertions, 0 updates, 0 deletions to 1 objects
+2026-03-30 19:51:19,364 DEBUG [org.hib.eve.int.AbstractFlushingEventListener] (main) Flushed: 0 (re)creations, 0 updates, 0 removals to 0 collections
+2026-03-30 19:51:19,364 DEBUG [org.hib.int.uti.EntityPrinter] (main) Listing entities:
+2026-03-30 19:51:19,365 DEBUG [org.hib.int.uti.EntityPrinter] (main) com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse{archivedAt=null, createdAt=2026-03-30T19:51:19.361697, businessUnitCode=REPLACE-TEST-001, location=AMSTERDAM-001, id=13, stock=40, version=0, capacity=80}
+2026-03-30 19:51:19,365 DEBUG [org.hib.SQL] (main) 
+    &amp#27;[34minsert&amp#27;[0m 
+    &amp#27;[34minto&amp#27;[0m
+        warehouse
+        (archivedAt, businessUnitCode, capacity, createdAt, location, stock, version, id) 
+    &amp#27;[34mvalues&amp#27;[0m
+        (?, ?, ?, ?, ?, ?, ?, ?)
+&amp#27;[35m[Hibernate]&amp#27;[0m 
+    &amp#27;[34minsert&amp#27;[0m 
+    &amp#27;[34minto&amp#27;[0m
+        warehouse
+        (archivedAt, businessUnitCode, capacity, createdAt, location, stock, version, id) 
+    &amp#27;[34mvalues&amp#27;[0m
+        (?, ?, ?, ?, ?, ?, ?, ?)
+2026-03-30 19:51:19,367 DEBUG [org.hib.cac.int.TimestampsCacheEnabledImpl] (main) Pre-invalidating space [warehouse], timestamp: 1774880539367
+2026-03-30 19:51:19,368 DEBUG [org.hib.eng.tra.int.TransactionImpl] (main) On TransactionImpl creation, JpaCompliance#isJpaTransactionComplianceEnabled == false
+2026-03-30 19:51:19,368 DEBUG [org.hib.res.jdb.int.LogicalConnectionManagedImpl] (main) Initiating JDBC connection release from beforeTransactionCompletion
+2026-03-30 19:51:19,369 DEBUG [org.hib.res.tra.int.SynchronizationRegistryStandardImpl] (main) Clearing local Synchronizations
+2026-03-30 19:51:19,370 DEBUG [org.hib.res.jdb.int.LogicalConnectionManagedImpl] (main) Initiating JDBC connection release from afterTransaction
+2026-03-30 19:51:19,371 DEBUG [org.hib.cac.int.TimestampsCacheEnabledImpl] (main) Invalidating space [warehouse], timestamp: 1774880479371
+2026-03-30 19:51:19,372 DEBUG [org.hib.res.jdb.int.LogicalConnectionManagedImpl] (main) `hibernate.connection.provider_disables_autocommit` was enabled.  This setting should only be enabled when you are certain that the Connections given to Hibernate by the ConnectionProvider have auto-commit disabled.  Enabling this setting when the Connections do not have auto-commit disabled will lead to Hibernate executing SQL operations outside of any JDBC/SQL transaction.
+2026-03-30 19:51:19,373 DEBUG [org.hib.res.tra.bac.jta.int.JtaTransactionCoordinatorImpl] (main) Hibernate RegisteredSynchronization successfully registered with JTA platform
+2026-03-30 19:51:19,374 DEBUG [org.hib.orm.sql.exec] (main) Skipping reading Query result cache data: cache-enabled = true, cache-mode = NORMAL
+2026-03-30 19:51:19,374 DEBUG [org.hib.orm.results] (main) Initializer list:
+	  com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse(443742398031100) -> EntityResultInitializer(com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse(443742398031100))@2035125068 (SingleTableEntityPersister(com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse))
+
+2026-03-30 19:51:19,375 DEBUG [org.hib.SQL] (main) 
+    &amp#27;[34mselect&amp#27;[0m
+        dw1_0.id,
+        dw1_0.archivedAt,
+        dw1_0.businessUnitCode,
+        dw1_0.capacity,
+        dw1_0.createdAt,
+        dw1_0.location,
+        dw1_0.stock,
+        dw1_0.version 
+    &amp#27;[34mfrom&amp#27;[0m
+        warehouse dw1_0 
+    &amp#27;[34mwhere&amp#27;[0m
+        dw1_0.businessUnitCode=? 
+    &amp#27;[34mfetch&amp#27;[0m
+        first ? &amp#27;[34mrows&amp#27;[0m &amp#27;[34monly&amp#27;[0m
+&amp#27;[35m[Hibernate]&amp#27;[0m 
+    &amp#27;[34mselect&amp#27;[0m
+        dw1_0.id,
+        dw1_0.archivedAt,
+        dw1_0.businessUnitCode,
+        dw1_0.capacity,
+        dw1_0.createdAt,
+        dw1_0.location,
+        dw1_0.stock,
+        dw1_0.version 
+    &amp#27;[34mfrom&amp#27;[0m
+        warehouse dw1_0 
+    &amp#27;[34mwhere&amp#27;[0m
+        dw1_0.businessUnitCode=? 
+    &amp#27;[34mfetch&amp#27;[0m
+        first ? &amp#27;[34mrows&amp#27;[0m &amp#27;[34monly&amp#27;[0m
+2026-03-30 19:51:19,375 DEBUG [org.hib.orm.results] (main) Extracted JDBC value [0] - [13]
+2026-03-30 19:51:19,376 DEBUG [org.hib.orm.res.loa.entity] (main) (EntityResultInitializer) Hydrated EntityKey (com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse(443742398031100)): 13
+2026-03-30 19:51:19,377 DEBUG [org.hib.orm.res.loa.entity] (main) (EntityResultInitializer) Created new entity instance [com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse(443742398031100)#13] : 181046446
+2026-03-30 19:51:19,377 DEBUG [org.hib.orm.results] (main) Extracted JDBC value [1] - [null]
+2026-03-30 19:51:19,377 DEBUG [org.hib.orm.results] (main) Extracted JDBC value [2] - [REPLACE-TEST-001]
+2026-03-30 19:51:19,378 DEBUG [org.hib.orm.results] (main) Extracted JDBC value [3] - [80]
+2026-03-30 19:51:19,378 DEBUG [org.hib.orm.results] (main) Extracted JDBC value [4] - [2026-03-30T19:51:19.361697]
+2026-03-30 19:51:19,379 DEBUG [org.hib.orm.results] (main) Extracted JDBC value [5] - [AMSTERDAM-001]
+2026-03-30 19:51:19,379 DEBUG [org.hib.orm.results] (main) Extracted JDBC value [6] - [40]
+2026-03-30 19:51:19,379 DEBUG [org.hib.orm.results] (main) Extracted JDBC value [7] - [0]
+2026-03-30 19:51:19,380 DEBUG [org.hib.orm.results] (main) Extracted JDBC value [7] - [0]
+2026-03-30 19:51:19,380 DEBUG [org.hib.orm.res.loa.entity] (main) (EntityResultInitializer) Done materializing entityInstance : com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse(443742398031100)#13
+2026-03-30 19:51:19,380 DEBUG [org.hib.orm.res.loading] (main) Calling top-level assembler (0 / 1) : org.hibernate.sql.results.graph.entity.internal.EntityAssembler@1cca09bc
+2026-03-30 19:51:19,380 DEBUG [org.hib.orm.res.loa.entity] (main) (ENTITYRESULTINITIALIZER) Adding entityInstance to second-level cache: com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse(443742398031100)#13
+2026-03-30 19:51:19,381 DEBUG [org.hib.eve.int.AbstractFlushingEventListener] (main) Processing flush-time cascades
+2026-03-30 19:51:19,382 DEBUG [org.hib.eve.int.AbstractFlushingEventListener] (main) Dirty checking collections
+2026-03-30 19:51:19,382 DEBUG [org.hib.eve.int.AbstractFlushingEventListener] (main) Flushed: 0 insertions, 0 updates, 0 deletions to 1 objects
+2026-03-30 19:51:19,382 DEBUG [org.hib.eve.int.AbstractFlushingEventListener] (main) Flushed: 0 (re)creations, 0 updates, 0 removals to 0 collections
+2026-03-30 19:51:19,382 DEBUG [org.hib.int.uti.EntityPrinter] (main) Listing entities:
+2026-03-30 19:51:19,383 DEBUG [org.hib.int.uti.EntityPrinter] (main) com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse{archivedAt=null, createdAt=2026-03-30T19:51:19.361697, businessUnitCode=REPLACE-TEST-001, location=AMSTERDAM-001, id=13, stock=40, version=0, capacity=80}
+2026-03-30 19:51:19,383 DEBUG [org.hib.orm.sql.exec] (main) Skipping reading Query result cache data: cache-enabled = true, cache-mode = NORMAL
+2026-03-30 19:51:19,383 DEBUG [org.hib.orm.results] (main) Initializer list:
+	  com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse(443742398031100) -> EntityResultInitializer(com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse(443742398031100))@729060356 (SingleTableEntityPersister(com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse))
+
+2026-03-30 19:51:19,384 DEBUG [org.hib.SQL] (main) 
+    &amp#27;[34mselect&amp#27;[0m
+        dw1_0.id,
+        dw1_0.archivedAt,
+        dw1_0.businessUnitCode,
+        dw1_0.capacity,
+        dw1_0.createdAt,
+        dw1_0.location,
+        dw1_0.stock,
+        dw1_0.version 
+    &amp#27;[34mfrom&amp#27;[0m
+        warehouse dw1_0 
+    &amp#27;[34mwhere&amp#27;[0m
+        dw1_0.businessUnitCode=? 
+    &amp#27;[34mfetch&amp#27;[0m
+        first ? &amp#27;[34mrows&amp#27;[0m &amp#27;[34monly&amp#27;[0m
+&amp#27;[35m[Hibernate]&amp#27;[0m 
+    &amp#27;[34mselect&amp#27;[0m
+        dw1_0.id,
+        dw1_0.archivedAt,
+        dw1_0.businessUnitCode,
+        dw1_0.capacity,
+        dw1_0.createdAt,
+        dw1_0.location,
+        dw1_0.stock,
+        dw1_0.version 
+    &amp#27;[34mfrom&amp#27;[0m
+        warehouse dw1_0 
+    &amp#27;[34mwhere&amp#27;[0m
+        dw1_0.businessUnitCode=? 
+    &amp#27;[34mfetch&amp#27;[0m
+        first ? &amp#27;[34mrows&amp#27;[0m &amp#27;[34monly&amp#27;[0m
+2026-03-30 19:51:19,384 DEBUG [org.hib.orm.results] (main) Extracted JDBC value [0] - [13]
+2026-03-30 19:51:19,384 DEBUG [org.hib.orm.res.loa.entity] (main) (EntityResultInitializer) Hydrated EntityKey (com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse(443742398031100)): 13
+2026-03-30 19:51:19,385 DEBUG [org.hib.orm.res.loading] (main) Calling top-level assembler (0 / 1) : org.hibernate.sql.results.graph.entity.internal.EntityAssembler@65c58330
+2026-03-30 19:51:19,385 DEBUG [org.hib.eve.int.AbstractFlushingEventListener] (main) Processing flush-time cascades
+2026-03-30 19:51:19,386 DEBUG [org.hib.eve.int.AbstractFlushingEventListener] (main) Dirty checking collections
+2026-03-30 19:51:19,386 DEBUG [org.hib.eve.int.AbstractFlushingEventListener] (main) Flushed: 0 insertions, 1 updates, 0 deletions to 1 objects
+2026-03-30 19:51:19,386 DEBUG [org.hib.eve.int.AbstractFlushingEventListener] (main) Flushed: 0 (re)creations, 0 updates, 0 removals to 0 collections
+2026-03-30 19:51:19,386 DEBUG [org.hib.int.uti.EntityPrinter] (main) Listing entities:
+2026-03-30 19:51:19,387 DEBUG [org.hib.int.uti.EntityPrinter] (main) com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse{archivedAt=null, createdAt=2026-03-30T19:51:19.361697, businessUnitCode=REPLACE-TEST-001, location=ZWOLLE-001, id=13, stock=15, version=0, capacity=30}
+2026-03-30 19:51:19,387 DEBUG [org.hib.eng.spi.ActionQueue] (main) Changes must be flushed to space: warehouse
+2026-03-30 19:51:19,387 DEBUG [org.hib.SQL] (main) 
+    &amp#27;[34mupdate&amp#27;[0m
+        warehouse 
+    &amp#27;[34mset&amp#27;[0m
+        archivedAt=?,
+        businessUnitCode=?,
+        capacity=?,
+        createdAt=?,
+        location=?,
+        stock=?,
+        version=? 
+    &amp#27;[34mwhere&amp#27;[0m
+        id=? 
+        &amp#27;[34mand&amp#27;[0m version=?
+&amp#27;[35m[Hibernate]&amp#27;[0m 
+    &amp#27;[34mupdate&amp#27;[0m
+        warehouse 
+    &amp#27;[34mset&amp#27;[0m
+        archivedAt=?,
+        businessUnitCode=?,
+        capacity=?,
+        createdAt=?,
+        location=?,
+        stock=?,
+        version=? 
+    &amp#27;[34mwhere&amp#27;[0m
+        id=? 
+        &amp#27;[34mand&amp#27;[0m version=?
+2026-03-30 19:51:19,388 DEBUG [org.hib.cac.int.TimestampsCacheEnabledImpl] (main) Pre-invalidating space [warehouse], timestamp: 1774880539388
+2026-03-30 19:51:19,388 DEBUG [org.hib.orm.sql.exec] (main) Skipping reading Query result cache data: cache-enabled = true, cache-mode = NORMAL
+2026-03-30 19:51:19,390 DEBUG [org.hib.orm.results] (main) Initializer list:
+	  com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse(443742398031100) -> EntityResultInitializer(com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse(443742398031100))@1054267387 (SingleTableEntityPersister(com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse))
+
+2026-03-30 19:51:19,390 DEBUG [org.hib.SQL] (main) 
+    &amp#27;[34mselect&amp#27;[0m
+        dw1_0.id,
+        dw1_0.archivedAt,
+        dw1_0.businessUnitCode,
+        dw1_0.capacity,
+        dw1_0.createdAt,
+        dw1_0.location,
+        dw1_0.stock,
+        dw1_0.version 
+    &amp#27;[34mfrom&amp#27;[0m
+        warehouse dw1_0 
+    &amp#27;[34mwhere&amp#27;[0m
+        dw1_0.businessUnitCode=? 
+    &amp#27;[34mfetch&amp#27;[0m
+        first ? &amp#27;[34mrows&amp#27;[0m &amp#27;[34monly&amp#27;[0m
+&amp#27;[35m[Hibernate]&amp#27;[0m 
+    &amp#27;[34mselect&amp#27;[0m
+        dw1_0.id,
+        dw1_0.archivedAt,
+        dw1_0.businessUnitCode,
+        dw1_0.capacity,
+        dw1_0.createdAt,
+        dw1_0.location,
+        dw1_0.stock,
+        dw1_0.version 
+    &amp#27;[34mfrom&amp#27;[0m
+        warehouse dw1_0 
+    &amp#27;[34mwhere&amp#27;[0m
+        dw1_0.businessUnitCode=? 
+    &amp#27;[34mfetch&amp#27;[0m
+        first ? &amp#27;[34mrows&amp#27;[0m &amp#27;[34monly&amp#27;[0m
+2026-03-30 19:51:19,391 DEBUG [org.hib.orm.results] (main) Extracted JDBC value [0] - [13]
+2026-03-30 19:51:19,391 DEBUG [org.hib.orm.res.loa.entity] (main) (EntityResultInitializer) Hydrated EntityKey (com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse(443742398031100)): 13
+2026-03-30 19:51:19,391 DEBUG [org.hib.orm.res.loading] (main) Calling top-level assembler (0 / 1) : org.hibernate.sql.results.graph.entity.internal.EntityAssembler@28c4cce2
+2026-03-30 19:51:19,391 DEBUG [org.hib.eve.int.AbstractFlushingEventListener] (main) Processing flush-time cascades
+2026-03-30 19:51:19,392 DEBUG [org.hib.eve.int.AbstractFlushingEventListener] (main) Dirty checking collections
+2026-03-30 19:51:19,392 DEBUG [org.hib.eve.int.AbstractFlushingEventListener] (main) Flushed: 0 insertions, 0 updates, 0 deletions to 1 objects
+2026-03-30 19:51:19,393 DEBUG [org.hib.eve.int.AbstractFlushingEventListener] (main) Flushed: 0 (re)creations, 0 updates, 0 removals to 0 collections
+2026-03-30 19:51:19,393 DEBUG [org.hib.int.uti.EntityPrinter] (main) Listing entities:
+2026-03-30 19:51:19,394 DEBUG [org.hib.int.uti.EntityPrinter] (main) com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse{archivedAt=null, createdAt=2026-03-30T19:51:19.361697, businessUnitCode=REPLACE-TEST-001, location=ZWOLLE-001, id=13, stock=15, version=1, capacity=30}
+2026-03-30 19:51:19,395 DEBUG [org.hib.eng.tra.int.TransactionImpl] (main) On TransactionImpl creation, JpaCompliance#isJpaTransactionComplianceEnabled == false
+2026-03-30 19:51:19,395 DEBUG [org.hib.res.jdb.int.LogicalConnectionManagedImpl] (main) Initiating JDBC connection release from beforeTransactionCompletion
+2026-03-30 19:51:19,397 DEBUG [org.hib.res.tra.int.SynchronizationRegistryStandardImpl] (main) Clearing local Synchronizations
+2026-03-30 19:51:19,397 DEBUG [org.hib.res.jdb.int.LogicalConnectionManagedImpl] (main) Initiating JDBC connection release from afterTransaction
+2026-03-30 19:51:19,397 DEBUG [org.hib.cac.int.TimestampsCacheEnabledImpl] (main) Invalidating space [warehouse], timestamp: 1774880479397
+]]></system-out>
+  </testcase>
+  <testcase name="testConcurrentReplaceCausesLostUpdates" classname="com.fulfilment.application.monolith.warehouses.domain.usecases.ReplaceWarehouseUseCaseTest" time="0.04">
+    <system-out><![CDATA[2026-03-30 19:51:19,401 DEBUG [org.hib.res.jdb.int.LogicalConnectionManagedImpl] (main) `hibernate.connection.provider_disables_autocommit` was enabled.  This setting should only be enabled when you are certain that the Connections given to Hibernate by the ConnectionProvider have auto-commit disabled.  Enabling this setting when the Connections do not have auto-commit disabled will lead to Hibernate executing SQL operations outside of any JDBC/SQL transaction.
+2026-03-30 19:51:19,402 DEBUG [org.hib.res.tra.bac.jta.int.JtaTransactionCoordinatorImpl] (main) Hibernate RegisteredSynchronization successfully registered with JTA platform
+2026-03-30 19:51:19,402 DEBUG [org.hib.cac.int.TimestampsCacheEnabledImpl] (main) Pre-invalidating space [warehouse], timestamp: 1774880539402
+2026-03-30 19:51:19,403 DEBUG [org.hib.orm.sql.ast.create] (main) Created new SQL alias : dw1_0
+2026-03-30 19:51:19,403 DEBUG [org.hib.orm.sql.ast.create] (main) Registration of TableGroup [StandardTableGroup(com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse(443742242085000))] with identifierForTableGroup [com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse] for NavigablePath [com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse] 
+2026-03-30 19:51:19,403 DEBUG [org.hib.SQL] (main) 
+    &amp#27;[34mdelete&amp#27;[0m 
+    &amp#27;[34mfrom&amp#27;[0m
+        warehouse dw1_0
+&amp#27;[35m[Hibernate]&amp#27;[0m 
+    &amp#27;[34mdelete&amp#27;[0m 
+    &amp#27;[34mfrom&amp#27;[0m
+        warehouse dw1_0
+2026-03-30 19:51:19,404 DEBUG [org.hib.eng.tra.int.TransactionImpl] (main) On TransactionImpl creation, JpaCompliance#isJpaTransactionComplianceEnabled == false
+2026-03-30 19:51:19,405 DEBUG [org.hib.res.jdb.int.LogicalConnectionManagedImpl] (main) Initiating JDBC connection release from beforeTransactionCompletion
+2026-03-30 19:51:19,405 DEBUG [org.hib.res.jdb.int.LogicalConnectionManagedImpl] (main) Initiating JDBC connection release from afterTransaction
+2026-03-30 19:51:19,406 DEBUG [org.hib.cac.int.TimestampsCacheEnabledImpl] (main) Invalidating space [warehouse], timestamp: 1774880479406
+2026-03-30 19:51:19,407 DEBUG [org.hib.res.jdb.int.LogicalConnectionManagedImpl] (main) `hibernate.connection.provider_disables_autocommit` was enabled.  This setting should only be enabled when you are certain that the Connections given to Hibernate by the ConnectionProvider have auto-commit disabled.  Enabling this setting when the Connections do not have auto-commit disabled will lead to Hibernate executing SQL operations outside of any JDBC/SQL transaction.
+2026-03-30 19:51:19,408 DEBUG [org.hib.res.tra.bac.jta.int.JtaTransactionCoordinatorImpl] (main) Hibernate RegisteredSynchronization successfully registered with JTA platform
+2026-03-30 19:51:19,409 DEBUG [org.hib.eve.int.AbstractSaveEventListener] (main) Generated identifier: 14, using strategy: org.hibernate.id.enhanced.SequenceStyleGenerator
+2026-03-30 19:51:19,410 DEBUG [org.hib.eve.int.AbstractFlushingEventListener] (main) Processing flush-time cascades
+2026-03-30 19:51:19,410 DEBUG [org.hib.eve.int.AbstractFlushingEventListener] (main) Dirty checking collections
+2026-03-30 19:51:19,411 DEBUG [org.hib.eve.int.AbstractFlushingEventListener] (main) Flushed: 1 insertions, 0 updates, 0 deletions to 1 objects
+2026-03-30 19:51:19,411 DEBUG [org.hib.eve.int.AbstractFlushingEventListener] (main) Flushed: 0 (re)creations, 0 updates, 0 removals to 0 collections
+2026-03-30 19:51:19,412 DEBUG [org.hib.int.uti.EntityPrinter] (main) Listing entities:
+2026-03-30 19:51:19,412 DEBUG [org.hib.int.uti.EntityPrinter] (main) com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse{archivedAt=null, createdAt=2026-03-30T19:51:19.407108900, businessUnitCode=CONCURRENT-REPLACE-001, location=AMSTERDAM-001, id=14, stock=50, version=0, capacity=100}
+2026-03-30 19:51:19,413 DEBUG [org.hib.SQL] (main) 
+    &amp#27;[34minsert&amp#27;[0m 
+    &amp#27;[34minto&amp#27;[0m
+        warehouse
+        (archivedAt, businessUnitCode, capacity, createdAt, location, stock, version, id) 
+    &amp#27;[34mvalues&amp#27;[0m
+        (?, ?, ?, ?, ?, ?, ?, ?)
+&amp#27;[35m[Hibernate]&amp#27;[0m 
+    &amp#27;[34minsert&amp#27;[0m 
+    &amp#27;[34minto&amp#27;[0m
+        warehouse
+        (archivedAt, businessUnitCode, capacity, createdAt, location, stock, version, id) 
+    &amp#27;[34mvalues&amp#27;[0m
+        (?, ?, ?, ?, ?, ?, ?, ?)
+2026-03-30 19:51:19,414 DEBUG [org.hib.cac.int.TimestampsCacheEnabledImpl] (main) Pre-invalidating space [warehouse], timestamp: 1774880539414
+2026-03-30 19:51:19,415 DEBUG [org.hib.eng.tra.int.TransactionImpl] (main) On TransactionImpl creation, JpaCompliance#isJpaTransactionComplianceEnabled == false
+2026-03-30 19:51:19,415 DEBUG [org.hib.res.jdb.int.LogicalConnectionManagedImpl] (main) Initiating JDBC connection release from beforeTransactionCompletion
+2026-03-30 19:51:19,415 DEBUG [org.hib.res.tra.int.SynchronizationRegistryStandardImpl] (main) Clearing local Synchronizations
+2026-03-30 19:51:19,415 DEBUG [org.hib.res.jdb.int.LogicalConnectionManagedImpl] (main) Initiating JDBC connection release from afterTransaction
+2026-03-30 19:51:19,416 DEBUG [org.hib.cac.int.TimestampsCacheEnabledImpl] (main) Invalidating space [warehouse], timestamp: 1774880479416
+2026-03-30 19:51:19,418 DEBUG [org.hib.res.jdb.int.LogicalConnectionManagedImpl] (pool-9-thread-2) `hibernate.connection.provider_disables_autocommit` was enabled.  This setting should only be enabled when you are certain that the Connections given to Hibernate by the ConnectionProvider have auto-commit disabled.  Enabling this setting when the Connections do not have auto-commit disabled will lead to Hibernate executing SQL operations outside of any JDBC/SQL transaction.
+2026-03-30 19:51:19,418 DEBUG [org.hib.res.jdb.int.LogicalConnectionManagedImpl] (pool-9-thread-1) `hibernate.connection.provider_disables_autocommit` was enabled.  This setting should only be enabled when you are certain that the Connections given to Hibernate by the ConnectionProvider have auto-commit disabled.  Enabling this setting when the Connections do not have auto-commit disabled will lead to Hibernate executing SQL operations outside of any JDBC/SQL transaction.
+2026-03-30 19:51:19,419 DEBUG [org.hib.res.tra.bac.jta.int.JtaTransactionCoordinatorImpl] (pool-9-thread-2) Hibernate RegisteredSynchronization successfully registered with JTA platform
+2026-03-30 19:51:19,419 DEBUG [org.hib.res.tra.bac.jta.int.JtaTransactionCoordinatorImpl] (pool-9-thread-1) Hibernate RegisteredSynchronization successfully registered with JTA platform
+2026-03-30 19:51:19,419 DEBUG [org.hib.orm.sql.exec] (pool-9-thread-1) Skipping reading Query result cache data: cache-enabled = true, cache-mode = NORMAL
+2026-03-30 19:51:19,419 DEBUG [org.hib.orm.sql.exec] (pool-9-thread-2) Skipping reading Query result cache data: cache-enabled = true, cache-mode = NORMAL
+2026-03-30 19:51:19,420 DEBUG [org.hib.orm.results] (pool-9-thread-1) Initializer list:
+	  com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse(443742398031100) -> EntityResultInitializer(com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse(443742398031100))@1945393067 (SingleTableEntityPersister(com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse))
+
+2026-03-30 19:51:19,420 DEBUG [org.hib.SQL] (pool-9-thread-1) 
+    &amp#27;[34mselect&amp#27;[0m
+        dw1_0.id,
+        dw1_0.archivedAt,
+        dw1_0.businessUnitCode,
+        dw1_0.capacity,
+        dw1_0.createdAt,
+        dw1_0.location,
+        dw1_0.stock,
+        dw1_0.version 
+    &amp#27;[34mfrom&amp#27;[0m
+        warehouse dw1_0 
+    &amp#27;[34mwhere&amp#27;[0m
+        dw1_0.businessUnitCode=? 
+    &amp#27;[34mfetch&amp#27;[0m
+        first ? &amp#27;[34mrows&amp#27;[0m &amp#27;[34monly&amp#27;[0m
+&amp#27;[35m[Hibernate]&amp#27;[0m 
+    &amp#27;[34mselect&amp#27;[0m
+        dw1_0.id,
+        dw1_0.archivedAt,
+        dw1_0.businessUnitCode,
+        dw1_0.capacity,
+        dw1_0.createdAt,
+        dw1_0.location,
+        dw1_0.stock,
+        dw1_0.version 
+    &amp#27;[34mfrom&amp#27;[0m
+        warehouse dw1_0 
+    &amp#27;[34mwhere&amp#27;[0m
+        dw1_0.businessUnitCode=? 
+    &amp#27;[34mfetch&amp#27;[0m
+        first ? &amp#27;[34mrows&amp#27;[0m &amp#27;[34monly&amp#27;[0m
+2026-03-30 19:51:19,420 DEBUG [org.hib.orm.results] (pool-9-thread-2) Initializer list:
+	  com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse(443742398031100) -> EntityResultInitializer(com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse(443742398031100))@878966262 (SingleTableEntityPersister(com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse))
+
+2026-03-30 19:51:19,421 DEBUG [org.hib.SQL] (pool-9-thread-2) 
+    &amp#27;[34mselect&amp#27;[0m
+        dw1_0.id,
+        dw1_0.archivedAt,
+        dw1_0.businessUnitCode,
+        dw1_0.capacity,
+        dw1_0.createdAt,
+        dw1_0.location,
+        dw1_0.stock,
+        dw1_0.version 
+    &amp#27;[34mfrom&amp#27;[0m
+        warehouse dw1_0 
+    &amp#27;[34mwhere&amp#27;[0m
+        dw1_0.businessUnitCode=? 
+    &amp#27;[34mfetch&amp#27;[0m
+        first ? &amp#27;[34mrows&amp#27;[0m &amp#27;[34monly&amp#27;[0m
+&amp#27;[35m[Hibernate]&amp#27;[0m 
+    &amp#27;[34mselect&amp#27;[0m
+        dw1_0.id,
+        dw1_0.archivedAt,
+        dw1_0.businessUnitCode,
+        dw1_0.capacity,
+        dw1_0.createdAt,
+        dw1_0.location,
+        dw1_0.stock,
+        dw1_0.version 
+    &amp#27;[34mfrom&amp#27;[0m
+        warehouse dw1_0 
+    &amp#27;[34mwhere&amp#27;[0m
+        dw1_0.businessUnitCode=? 
+    &amp#27;[34mfetch&amp#27;[0m
+        first ? &amp#27;[34mrows&amp#27;[0m &amp#27;[34monly&amp#27;[0m
+2026-03-30 19:51:19,421 DEBUG [org.hib.orm.results] (pool-9-thread-1) Extracted JDBC value [0] - [14]
+2026-03-30 19:51:19,421 DEBUG [org.hib.orm.res.loa.entity] (pool-9-thread-1) (EntityResultInitializer) Hydrated EntityKey (com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse(443742398031100)): 14
+2026-03-30 19:51:19,422 DEBUG [org.hib.orm.results] (pool-9-thread-2) Extracted JDBC value [0] - [14]
+2026-03-30 19:51:19,422 DEBUG [org.hib.orm.res.loa.entity] (pool-9-thread-2) (EntityResultInitializer) Hydrated EntityKey (com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse(443742398031100)): 14
+2026-03-30 19:51:19,422 DEBUG [org.hib.orm.res.loa.entity] (pool-9-thread-1) (EntityResultInitializer) Created new entity instance [com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse(443742398031100)#14] : 61982987
+2026-03-30 19:51:19,422 DEBUG [org.hib.orm.res.loa.entity] (pool-9-thread-2) (EntityResultInitializer) Created new entity instance [com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse(443742398031100)#14] : 1147251579
+2026-03-30 19:51:19,422 DEBUG [org.hib.orm.results] (pool-9-thread-1) Extracted JDBC value [1] - [null]
+2026-03-30 19:51:19,423 DEBUG [org.hib.orm.results] (pool-9-thread-2) Extracted JDBC value [1] - [null]
+2026-03-30 19:51:19,423 DEBUG [org.hib.orm.results] (pool-9-thread-1) Extracted JDBC value [2] - [CONCURRENT-REPLACE-001]
+2026-03-30 19:51:19,423 DEBUG [org.hib.orm.results] (pool-9-thread-2) Extracted JDBC value [2] - [CONCURRENT-REPLACE-001]
+2026-03-30 19:51:19,423 DEBUG [org.hib.orm.results] (pool-9-thread-1) Extracted JDBC value [3] - [100]
+2026-03-30 19:51:19,423 DEBUG [org.hib.orm.results] (pool-9-thread-2) Extracted JDBC value [3] - [100]
+2026-03-30 19:51:19,423 DEBUG [org.hib.orm.results] (pool-9-thread-1) Extracted JDBC value [4] - [2026-03-30T19:51:19.407109]
+2026-03-30 19:51:19,425 DEBUG [org.hib.orm.results] (pool-9-thread-2) Extracted JDBC value [4] - [2026-03-30T19:51:19.407109]
+2026-03-30 19:51:19,425 DEBUG [org.hib.orm.results] (pool-9-thread-2) Extracted JDBC value [5] - [AMSTERDAM-001]
+2026-03-30 19:51:19,425 DEBUG [org.hib.orm.results] (pool-9-thread-1) Extracted JDBC value [5] - [AMSTERDAM-001]
+2026-03-30 19:51:19,425 DEBUG [org.hib.orm.results] (pool-9-thread-2) Extracted JDBC value [6] - [50]
+2026-03-30 19:51:19,425 DEBUG [org.hib.orm.results] (pool-9-thread-1) Extracted JDBC value [6] - [50]
+2026-03-30 19:51:19,425 DEBUG [org.hib.orm.results] (pool-9-thread-2) Extracted JDBC value [7] - [0]
+2026-03-30 19:51:19,426 DEBUG [org.hib.orm.results] (pool-9-thread-1) Extracted JDBC value [7] - [0]
+2026-03-30 19:51:19,426 DEBUG [org.hib.orm.results] (pool-9-thread-2) Extracted JDBC value [7] - [0]
+2026-03-30 19:51:19,426 DEBUG [org.hib.orm.res.loa.entity] (pool-9-thread-2) (EntityResultInitializer) Done materializing entityInstance : com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse(443742398031100)#14
+2026-03-30 19:51:19,426 DEBUG [org.hib.orm.results] (pool-9-thread-1) Extracted JDBC value [7] - [0]
+2026-03-30 19:51:19,426 DEBUG [org.hib.orm.res.loading] (pool-9-thread-2) Calling top-level assembler (0 / 1) : org.hibernate.sql.results.graph.entity.internal.EntityAssembler@17533532
+2026-03-30 19:51:19,426 DEBUG [org.hib.orm.res.loa.entity] (pool-9-thread-2) (ENTITYRESULTINITIALIZER) Adding entityInstance to second-level cache: com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse(443742398031100)#14
+2026-03-30 19:51:19,426 DEBUG [org.hib.orm.res.loa.entity] (pool-9-thread-1) (EntityResultInitializer) Done materializing entityInstance : com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse(443742398031100)#14
+2026-03-30 19:51:19,427 DEBUG [org.hib.orm.res.loading] (pool-9-thread-1) Calling top-level assembler (0 / 1) : org.hibernate.sql.results.graph.entity.internal.EntityAssembler@2abb4fc5
+2026-03-30 19:51:19,427 DEBUG [org.hib.orm.res.loa.entity] (pool-9-thread-1) (ENTITYRESULTINITIALIZER) Adding entityInstance to second-level cache: com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse(443742398031100)#14
+2026-03-30 19:51:19,428 DEBUG [org.hib.res.jdb.int.LogicalConnectionManagedImpl] (pool-9-thread-2) Initiating JDBC connection release from afterTransaction
+2026-03-30 19:51:19,428 DEBUG [org.hib.eng.tra.int.TransactionImpl] (pool-9-thread-2) On TransactionImpl creation, JpaCompliance#isJpaTransactionComplianceEnabled == false
+2026-03-30 19:51:19,428 DEBUG [org.hib.res.jdb.int.LogicalConnectionManagedImpl] (pool-9-thread-1) Initiating JDBC connection release from afterTransaction
+2026-03-30 19:51:19,429 DEBUG [org.hib.eng.tra.int.TransactionImpl] (pool-9-thread-1) On TransactionImpl creation, JpaCompliance#isJpaTransactionComplianceEnabled == false
+2026-03-30 19:51:19,430 DEBUG [org.hib.res.jdb.int.LogicalConnectionManagedImpl] (main) `hibernate.connection.provider_disables_autocommit` was enabled.  This setting should only be enabled when you are certain that the Connections given to Hibernate by the ConnectionProvider have auto-commit disabled.  Enabling this setting when the Connections do not have auto-commit disabled will lead to Hibernate executing SQL operations outside of any JDBC/SQL transaction.
+2026-03-30 19:51:19,430 DEBUG [org.hib.orm.sql.exec] (main) Skipping reading Query result cache data: cache-enabled = true, cache-mode = NORMAL
+2026-03-30 19:51:19,431 DEBUG [org.hib.orm.results] (main) Initializer list:
+	  com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse(443742398031100) -> EntityResultInitializer(com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse(443742398031100))@301141958 (SingleTableEntityPersister(com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse))
+
+2026-03-30 19:51:19,432 DEBUG [org.hib.SQL] (main) 
+    &amp#27;[34mselect&amp#27;[0m
+        dw1_0.id,
+        dw1_0.archivedAt,
+        dw1_0.businessUnitCode,
+        dw1_0.capacity,
+        dw1_0.createdAt,
+        dw1_0.location,
+        dw1_0.stock,
+        dw1_0.version 
+    &amp#27;[34mfrom&amp#27;[0m
+        warehouse dw1_0 
+    &amp#27;[34mwhere&amp#27;[0m
+        dw1_0.businessUnitCode=? 
+    &amp#27;[34mfetch&amp#27;[0m
+        first ? &amp#27;[34mrows&amp#27;[0m &amp#27;[34monly&amp#27;[0m
+&amp#27;[35m[Hibernate]&amp#27;[0m 
+    &amp#27;[34mselect&amp#27;[0m
+        dw1_0.id,
+        dw1_0.archivedAt,
+        dw1_0.businessUnitCode,
+        dw1_0.capacity,
+        dw1_0.createdAt,
+        dw1_0.location,
+        dw1_0.stock,
+        dw1_0.version 
+    &amp#27;[34mfrom&amp#27;[0m
+        warehouse dw1_0 
+    &amp#27;[34mwhere&amp#27;[0m
+        dw1_0.businessUnitCode=? 
+    &amp#27;[34mfetch&amp#27;[0m
+        first ? &amp#27;[34mrows&amp#27;[0m &amp#27;[34monly&amp#27;[0m
+2026-03-30 19:51:19,433 DEBUG [org.hib.orm.results] (main) Extracted JDBC value [0] - [14]
+2026-03-30 19:51:19,433 DEBUG [org.hib.orm.res.loa.entity] (main) (EntityResultInitializer) Hydrated EntityKey (com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse(443742398031100)): 14
+2026-03-30 19:51:19,434 DEBUG [org.hib.orm.res.loa.entity] (main) (EntityResultInitializer) Created new entity instance [com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse(443742398031100)#14] : 304581916
+2026-03-30 19:51:19,434 DEBUG [org.hib.orm.results] (main) Extracted JDBC value [1] - [null]
+2026-03-30 19:51:19,434 DEBUG [org.hib.orm.results] (main) Extracted JDBC value [2] - [CONCURRENT-REPLACE-001]
+2026-03-30 19:51:19,435 DEBUG [org.hib.orm.results] (main) Extracted JDBC value [3] - [100]
+2026-03-30 19:51:19,435 DEBUG [org.hib.orm.results] (main) Extracted JDBC value [4] - [2026-03-30T19:51:19.407109]
+2026-03-30 19:51:19,435 DEBUG [org.hib.orm.results] (main) Extracted JDBC value [5] - [AMSTERDAM-001]
+2026-03-30 19:51:19,436 DEBUG [org.hib.orm.results] (main) Extracted JDBC value [6] - [50]
+2026-03-30 19:51:19,436 DEBUG [org.hib.orm.results] (main) Extracted JDBC value [7] - [0]
+2026-03-30 19:51:19,437 DEBUG [org.hib.orm.results] (main) Extracted JDBC value [7] - [0]
+2026-03-30 19:51:19,437 DEBUG [org.hib.orm.res.loa.entity] (main) (EntityResultInitializer) Done materializing entityInstance : com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse(443742398031100)#14
+2026-03-30 19:51:19,437 DEBUG [org.hib.orm.res.loading] (main) Calling top-level assembler (0 / 1) : org.hibernate.sql.results.graph.entity.internal.EntityAssembler@1b232da1
+2026-03-30 19:51:19,438 DEBUG [org.hib.orm.res.loa.entity] (main) (ENTITYRESULTINITIALIZER) Adding entityInstance to second-level cache: com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse(443742398031100)#14
+2026-03-30 19:51:19,438 DEBUG [org.hib.res.jdb.int.LogicalConnectionManagedImpl] (main) Initiating JDBC connection release from afterTransaction
+2026-03-30 19:51:19,438 DEBUG [org.hib.res.jdb.int.LogicalConnectionManagedImpl] (main) Initiating JDBC connection release from afterTransaction
+]]></system-out>
+  </testcase>
+  <testcase name="testCapacityAndStockValidations(InvalidReplaceScenario)[1]" classname="com.fulfilment.application.monolith.warehouses.domain.usecases.ReplaceWarehouseUseCaseTest" time="0.039">
+    <system-out><![CDATA[2026-03-30 19:51:19,450 DEBUG [org.hib.res.jdb.int.LogicalConnectionManagedImpl] (main) `hibernate.connection.provider_disables_autocommit` was enabled.  This setting should only be enabled when you are certain that the Connections given to Hibernate by the ConnectionProvider have auto-commit disabled.  Enabling this setting when the Connections do not have auto-commit disabled will lead to Hibernate executing SQL operations outside of any JDBC/SQL transaction.
+2026-03-30 19:51:19,450 DEBUG [org.hib.res.tra.bac.jta.int.JtaTransactionCoordinatorImpl] (main) Hibernate RegisteredSynchronization successfully registered with JTA platform
+2026-03-30 19:51:19,451 DEBUG [org.hib.cac.int.TimestampsCacheEnabledImpl] (main) Pre-invalidating space [warehouse], timestamp: 1774880539451
+2026-03-30 19:51:19,451 DEBUG [org.hib.orm.sql.ast.create] (main) Created new SQL alias : dw1_0
+2026-03-30 19:51:19,452 DEBUG [org.hib.orm.sql.ast.create] (main) Registration of TableGroup [StandardTableGroup(com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse(443742242085000))] with identifierForTableGroup [com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse] for NavigablePath [com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse] 
+2026-03-30 19:51:19,452 DEBUG [org.hib.SQL] (main) 
+    &amp#27;[34mdelete&amp#27;[0m 
+    &amp#27;[34mfrom&amp#27;[0m
+        warehouse dw1_0
+&amp#27;[35m[Hibernate]&amp#27;[0m 
+    &amp#27;[34mdelete&amp#27;[0m 
+    &amp#27;[34mfrom&amp#27;[0m
+        warehouse dw1_0
+2026-03-30 19:51:19,453 DEBUG [org.hib.eng.tra.int.TransactionImpl] (main) On TransactionImpl creation, JpaCompliance#isJpaTransactionComplianceEnabled == false
+2026-03-30 19:51:19,453 DEBUG [org.hib.res.jdb.int.LogicalConnectionManagedImpl] (main) Initiating JDBC connection release from beforeTransactionCompletion
+2026-03-30 19:51:19,454 DEBUG [org.hib.res.jdb.int.LogicalConnectionManagedImpl] (main) Initiating JDBC connection release from afterTransaction
+2026-03-30 19:51:19,454 DEBUG [org.hib.cac.int.TimestampsCacheEnabledImpl] (main) Invalidating space [warehouse], timestamp: 1774880479454
+2026-03-30 19:51:19,466 DEBUG [org.hib.res.jdb.int.LogicalConnectionManagedImpl] (main) `hibernate.connection.provider_disables_autocommit` was enabled.  This setting should only be enabled when you are certain that the Connections given to Hibernate by the ConnectionProvider have auto-commit disabled.  Enabling this setting when the Connections do not have auto-commit disabled will lead to Hibernate executing SQL operations outside of any JDBC/SQL transaction.
+2026-03-30 19:51:19,466 DEBUG [org.hib.res.tra.bac.jta.int.JtaTransactionCoordinatorImpl] (main) Hibernate RegisteredSynchronization successfully registered with JTA platform
+2026-03-30 19:51:19,467 DEBUG [org.hib.eve.int.AbstractSaveEventListener] (main) Generated identifier: 15, using strategy: org.hibernate.id.enhanced.SequenceStyleGenerator
+2026-03-30 19:51:19,467 DEBUG [org.hib.eve.int.AbstractFlushingEventListener] (main) Processing flush-time cascades
+2026-03-30 19:51:19,467 DEBUG [org.hib.eve.int.AbstractFlushingEventListener] (main) Dirty checking collections
+2026-03-30 19:51:19,468 DEBUG [org.hib.eve.int.AbstractFlushingEventListener] (main) Flushed: 1 insertions, 0 updates, 0 deletions to 1 objects
+2026-03-30 19:51:19,468 DEBUG [org.hib.eve.int.AbstractFlushingEventListener] (main) Flushed: 0 (re)creations, 0 updates, 0 removals to 0 collections
+2026-03-30 19:51:19,468 DEBUG [org.hib.int.uti.EntityPrinter] (main) Listing entities:
+2026-03-30 19:51:19,468 DEBUG [org.hib.int.uti.EntityPrinter] (main) com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse{archivedAt=null, createdAt=2026-03-30T19:51:19.465914500, businessUnitCode=REPLACE-VALIDATION, location=AMSTERDAM-001, id=15, stock=40, version=0, capacity=80}
+2026-03-30 19:51:19,469 DEBUG [org.hib.SQL] (main) 
+    &amp#27;[34minsert&amp#27;[0m 
+    &amp#27;[34minto&amp#27;[0m
+        warehouse
+        (archivedAt, businessUnitCode, capacity, createdAt, location, stock, version, id) 
+    &amp#27;[34mvalues&amp#27;[0m
+        (?, ?, ?, ?, ?, ?, ?, ?)
+&amp#27;[35m[Hibernate]&amp#27;[0m 
+    &amp#27;[34minsert&amp#27;[0m 
+    &amp#27;[34minto&amp#27;[0m
+        warehouse
+        (archivedAt, businessUnitCode, capacity, createdAt, location, stock, version, id) 
+    &amp#27;[34mvalues&amp#27;[0m
+        (?, ?, ?, ?, ?, ?, ?, ?)
+2026-03-30 19:51:19,470 DEBUG [org.hib.cac.int.TimestampsCacheEnabledImpl] (main) Pre-invalidating space [warehouse], timestamp: 1774880539470
+2026-03-30 19:51:19,470 DEBUG [org.hib.eng.tra.int.TransactionImpl] (main) On TransactionImpl creation, JpaCompliance#isJpaTransactionComplianceEnabled == false
+2026-03-30 19:51:19,471 DEBUG [org.hib.res.jdb.int.LogicalConnectionManagedImpl] (main) Initiating JDBC connection release from beforeTransactionCompletion
+2026-03-30 19:51:19,471 DEBUG [org.hib.res.tra.int.SynchronizationRegistryStandardImpl] (main) Clearing local Synchronizations
+2026-03-30 19:51:19,471 DEBUG [org.hib.res.jdb.int.LogicalConnectionManagedImpl] (main) Initiating JDBC connection release from afterTransaction
+2026-03-30 19:51:19,472 DEBUG [org.hib.cac.int.TimestampsCacheEnabledImpl] (main) Invalidating space [warehouse], timestamp: 1774880479472
+2026-03-30 19:51:19,472 DEBUG [org.hib.res.jdb.int.LogicalConnectionManagedImpl] (main) `hibernate.connection.provider_disables_autocommit` was enabled.  This setting should only be enabled when you are certain that the Connections given to Hibernate by the ConnectionProvider have auto-commit disabled.  Enabling this setting when the Connections do not have auto-commit disabled will lead to Hibernate executing SQL operations outside of any JDBC/SQL transaction.
+2026-03-30 19:51:19,473 DEBUG [org.hib.res.tra.bac.jta.int.JtaTransactionCoordinatorImpl] (main) Hibernate RegisteredSynchronization successfully registered with JTA platform
+2026-03-30 19:51:19,473 DEBUG [org.hib.orm.sql.exec] (main) Skipping reading Query result cache data: cache-enabled = true, cache-mode = NORMAL
+2026-03-30 19:51:19,474 DEBUG [org.hib.orm.results] (main) Initializer list:
+	  com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse(443742398031100) -> EntityResultInitializer(com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse(443742398031100))@60657033 (SingleTableEntityPersister(com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse))
+
+2026-03-30 19:51:19,474 DEBUG [org.hib.SQL] (main) 
+    &amp#27;[34mselect&amp#27;[0m
+        dw1_0.id,
+        dw1_0.archivedAt,
+        dw1_0.businessUnitCode,
+        dw1_0.capacity,
+        dw1_0.createdAt,
+        dw1_0.location,
+        dw1_0.stock,
+        dw1_0.version 
+    &amp#27;[34mfrom&amp#27;[0m
+        warehouse dw1_0 
+    &amp#27;[34mwhere&amp#27;[0m
+        dw1_0.businessUnitCode=? 
+    &amp#27;[34mfetch&amp#27;[0m
+        first ? &amp#27;[34mrows&amp#27;[0m &amp#27;[34monly&amp#27;[0m
+&amp#27;[35m[Hibernate]&amp#27;[0m 
+    &amp#27;[34mselect&amp#27;[0m
+        dw1_0.id,
+        dw1_0.archivedAt,
+        dw1_0.businessUnitCode,
+        dw1_0.capacity,
+        dw1_0.createdAt,
+        dw1_0.location,
+        dw1_0.stock,
+        dw1_0.version 
+    &amp#27;[34mfrom&amp#27;[0m
+        warehouse dw1_0 
+    &amp#27;[34mwhere&amp#27;[0m
+        dw1_0.businessUnitCode=? 
+    &amp#27;[34mfetch&amp#27;[0m
+        first ? &amp#27;[34mrows&amp#27;[0m &amp#27;[34monly&amp#27;[0m
+2026-03-30 19:51:19,475 DEBUG [org.hib.orm.results] (main) Extracted JDBC value [0] - [15]
+2026-03-30 19:51:19,475 DEBUG [org.hib.orm.res.loa.entity] (main) (EntityResultInitializer) Hydrated EntityKey (com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse(443742398031100)): 15
+2026-03-30 19:51:19,475 DEBUG [org.hib.orm.res.loa.entity] (main) (EntityResultInitializer) Created new entity instance [com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse(443742398031100)#15] : 60216880
+2026-03-30 19:51:19,475 DEBUG [org.hib.orm.results] (main) Extracted JDBC value [1] - [null]
+2026-03-30 19:51:19,476 DEBUG [org.hib.orm.results] (main) Extracted JDBC value [2] - [REPLACE-VALIDATION]
+2026-03-30 19:51:19,477 DEBUG [org.hib.orm.results] (main) Extracted JDBC value [3] - [80]
+2026-03-30 19:51:19,478 DEBUG [org.hib.orm.results] (main) Extracted JDBC value [4] - [2026-03-30T19:51:19.465915]
+2026-03-30 19:51:19,479 DEBUG [org.hib.orm.results] (main) Extracted JDBC value [5] - [AMSTERDAM-001]
+2026-03-30 19:51:19,479 DEBUG [org.hib.orm.results] (main) Extracted JDBC value [6] - [40]
+2026-03-30 19:51:19,479 DEBUG [org.hib.orm.results] (main) Extracted JDBC value [7] - [0]
+2026-03-30 19:51:19,480 DEBUG [org.hib.orm.results] (main) Extracted JDBC value [7] - [0]
+2026-03-30 19:51:19,481 DEBUG [org.hib.orm.res.loa.entity] (main) (EntityResultInitializer) Done materializing entityInstance : com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse(443742398031100)#15
+2026-03-30 19:51:19,481 DEBUG [org.hib.orm.res.loading] (main) Calling top-level assembler (0 / 1) : org.hibernate.sql.results.graph.entity.internal.EntityAssembler@5593dd2b
+2026-03-30 19:51:19,481 DEBUG [org.hib.orm.res.loa.entity] (main) (ENTITYRESULTINITIALIZER) Adding entityInstance to second-level cache: com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse(443742398031100)#15
+2026-03-30 19:51:19,482 DEBUG [org.hib.eve.int.AbstractFlushingEventListener] (main) Processing flush-time cascades
+2026-03-30 19:51:19,482 DEBUG [org.hib.eve.int.AbstractFlushingEventListener] (main) Dirty checking collections
+2026-03-30 19:51:19,483 DEBUG [org.hib.eve.int.AbstractFlushingEventListener] (main) Flushed: 0 insertions, 0 updates, 0 deletions to 1 objects
+2026-03-30 19:51:19,483 DEBUG [org.hib.eve.int.AbstractFlushingEventListener] (main) Flushed: 0 (re)creations, 0 updates, 0 removals to 0 collections
+2026-03-30 19:51:19,484 DEBUG [org.hib.int.uti.EntityPrinter] (main) Listing entities:
+2026-03-30 19:51:19,485 DEBUG [org.hib.int.uti.EntityPrinter] (main) com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse{archivedAt=null, createdAt=2026-03-30T19:51:19.465915, businessUnitCode=REPLACE-VALIDATION, location=AMSTERDAM-001, id=15, stock=40, version=0, capacity=80}
+2026-03-30 19:51:19,486 DEBUG [org.hib.eng.tra.int.TransactionImpl] (main) On TransactionImpl creation, JpaCompliance#isJpaTransactionComplianceEnabled == false
+2026-03-30 19:51:19,486 DEBUG [org.hib.res.jdb.int.LogicalConnectionManagedImpl] (main) Initiating JDBC connection release from beforeTransactionCompletion
+2026-03-30 19:51:19,486 DEBUG [org.hib.res.jdb.int.LogicalConnectionManagedImpl] (main) Initiating JDBC connection release from afterTransaction
+]]></system-out>
+  </testcase>
+  <testcase name="testCapacityAndStockValidations(InvalidReplaceScenario)[2]" classname="com.fulfilment.application.monolith.warehouses.domain.usecases.ReplaceWarehouseUseCaseTest" time="0.034">
+    <system-out><![CDATA[2026-03-30 19:51:19,490 DEBUG [org.hib.res.jdb.int.LogicalConnectionManagedImpl] (main) `hibernate.connection.provider_disables_autocommit` was enabled.  This setting should only be enabled when you are certain that the Connections given to Hibernate by the ConnectionProvider have auto-commit disabled.  Enabling this setting when the Connections do not have auto-commit disabled will lead to Hibernate executing SQL operations outside of any JDBC/SQL transaction.
+2026-03-30 19:51:19,491 DEBUG [org.hib.res.tra.bac.jta.int.JtaTransactionCoordinatorImpl] (main) Hibernate RegisteredSynchronization successfully registered with JTA platform
+2026-03-30 19:51:19,492 DEBUG [org.hib.cac.int.TimestampsCacheEnabledImpl] (main) Pre-invalidating space [warehouse], timestamp: 1774880539492
+2026-03-30 19:51:19,495 DEBUG [org.hib.orm.sql.ast.create] (main) Created new SQL alias : dw1_0
+2026-03-30 19:51:19,495 DEBUG [org.hib.orm.sql.ast.create] (main) Registration of TableGroup [StandardTableGroup(com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse(443742242085000))] with identifierForTableGroup [com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse] for NavigablePath [com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse] 
+2026-03-30 19:51:19,495 DEBUG [org.hib.SQL] (main) 
+    &amp#27;[34mdelete&amp#27;[0m 
+    &amp#27;[34mfrom&amp#27;[0m
+        warehouse dw1_0
+&amp#27;[35m[Hibernate]&amp#27;[0m 
+    &amp#27;[34mdelete&amp#27;[0m 
+    &amp#27;[34mfrom&amp#27;[0m
+        warehouse dw1_0
+2026-03-30 19:51:19,497 DEBUG [org.hib.eng.tra.int.TransactionImpl] (main) On TransactionImpl creation, JpaCompliance#isJpaTransactionComplianceEnabled == false
+2026-03-30 19:51:19,499 DEBUG [org.hib.res.jdb.int.LogicalConnectionManagedImpl] (main) Initiating JDBC connection release from beforeTransactionCompletion
+2026-03-30 19:51:19,502 DEBUG [org.hib.res.jdb.int.LogicalConnectionManagedImpl] (main) Initiating JDBC connection release from afterTransaction
+2026-03-30 19:51:19,502 DEBUG [org.hib.cac.int.TimestampsCacheEnabledImpl] (main) Invalidating space [warehouse], timestamp: 1774880479502
+2026-03-30 19:51:19,504 DEBUG [org.hib.res.jdb.int.LogicalConnectionManagedImpl] (main) `hibernate.connection.provider_disables_autocommit` was enabled.  This setting should only be enabled when you are certain that the Connections given to Hibernate by the ConnectionProvider have auto-commit disabled.  Enabling this setting when the Connections do not have auto-commit disabled will lead to Hibernate executing SQL operations outside of any JDBC/SQL transaction.
+2026-03-30 19:51:19,504 DEBUG [org.hib.res.tra.bac.jta.int.JtaTransactionCoordinatorImpl] (main) Hibernate RegisteredSynchronization successfully registered with JTA platform
+2026-03-30 19:51:19,505 DEBUG [org.hib.eve.int.AbstractSaveEventListener] (main) Generated identifier: 16, using strategy: org.hibernate.id.enhanced.SequenceStyleGenerator
+2026-03-30 19:51:19,505 DEBUG [org.hib.eve.int.AbstractFlushingEventListener] (main) Processing flush-time cascades
+2026-03-30 19:51:19,506 DEBUG [org.hib.eve.int.AbstractFlushingEventListener] (main) Dirty checking collections
+2026-03-30 19:51:19,506 DEBUG [org.hib.eve.int.AbstractFlushingEventListener] (main) Flushed: 1 insertions, 0 updates, 0 deletions to 1 objects
+2026-03-30 19:51:19,506 DEBUG [org.hib.eve.int.AbstractFlushingEventListener] (main) Flushed: 0 (re)creations, 0 updates, 0 removals to 0 collections
+2026-03-30 19:51:19,506 DEBUG [org.hib.int.uti.EntityPrinter] (main) Listing entities:
+2026-03-30 19:51:19,506 DEBUG [org.hib.int.uti.EntityPrinter] (main) com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse{archivedAt=null, createdAt=2026-03-30T19:51:19.504444400, businessUnitCode=REPLACE-VALIDATION, location=AMSTERDAM-001, id=16, stock=40, version=0, capacity=80}
+2026-03-30 19:51:19,507 DEBUG [org.hib.SQL] (main) 
+    &amp#27;[34minsert&amp#27;[0m 
+    &amp#27;[34minto&amp#27;[0m
+        warehouse
+        (archivedAt, businessUnitCode, capacity, createdAt, location, stock, version, id) 
+    &amp#27;[34mvalues&amp#27;[0m
+        (?, ?, ?, ?, ?, ?, ?, ?)
+&amp#27;[35m[Hibernate]&amp#27;[0m 
+    &amp#27;[34minsert&amp#27;[0m 
+    &amp#27;[34minto&amp#27;[0m
+        warehouse
+        (archivedAt, businessUnitCode, capacity, createdAt, location, stock, version, id) 
+    &amp#27;[34mvalues&amp#27;[0m
+        (?, ?, ?, ?, ?, ?, ?, ?)
+2026-03-30 19:51:19,509 DEBUG [org.hib.cac.int.TimestampsCacheEnabledImpl] (main) Pre-invalidating space [warehouse], timestamp: 1774880539509
+2026-03-30 19:51:19,510 DEBUG [org.hib.eng.tra.int.TransactionImpl] (main) On TransactionImpl creation, JpaCompliance#isJpaTransactionComplianceEnabled == false
+2026-03-30 19:51:19,510 DEBUG [org.hib.res.jdb.int.LogicalConnectionManagedImpl] (main) Initiating JDBC connection release from beforeTransactionCompletion
+2026-03-30 19:51:19,511 DEBUG [org.hib.res.tra.int.SynchronizationRegistryStandardImpl] (main) Clearing local Synchronizations
+2026-03-30 19:51:19,511 DEBUG [org.hib.res.jdb.int.LogicalConnectionManagedImpl] (main) Initiating JDBC connection release from afterTransaction
+2026-03-30 19:51:19,511 DEBUG [org.hib.cac.int.TimestampsCacheEnabledImpl] (main) Invalidating space [warehouse], timestamp: 1774880479511
+2026-03-30 19:51:19,512 DEBUG [org.hib.res.jdb.int.LogicalConnectionManagedImpl] (main) `hibernate.connection.provider_disables_autocommit` was enabled.  This setting should only be enabled when you are certain that the Connections given to Hibernate by the ConnectionProvider have auto-commit disabled.  Enabling this setting when the Connections do not have auto-commit disabled will lead to Hibernate executing SQL operations outside of any JDBC/SQL transaction.
+2026-03-30 19:51:19,513 DEBUG [org.hib.res.tra.bac.jta.int.JtaTransactionCoordinatorImpl] (main) Hibernate RegisteredSynchronization successfully registered with JTA platform
+2026-03-30 19:51:19,513 DEBUG [org.hib.orm.sql.exec] (main) Skipping reading Query result cache data: cache-enabled = true, cache-mode = NORMAL
+2026-03-30 19:51:19,513 DEBUG [org.hib.orm.results] (main) Initializer list:
+	  com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse(443742398031100) -> EntityResultInitializer(com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse(443742398031100))@1602527654 (SingleTableEntityPersister(com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse))
+
+2026-03-30 19:51:19,514 DEBUG [org.hib.SQL] (main) 
+    &amp#27;[34mselect&amp#27;[0m
+        dw1_0.id,
+        dw1_0.archivedAt,
+        dw1_0.businessUnitCode,
+        dw1_0.capacity,
+        dw1_0.createdAt,
+        dw1_0.location,
+        dw1_0.stock,
+        dw1_0.version 
+    &amp#27;[34mfrom&amp#27;[0m
+        warehouse dw1_0 
+    &amp#27;[34mwhere&amp#27;[0m
+        dw1_0.businessUnitCode=? 
+    &amp#27;[34mfetch&amp#27;[0m
+        first ? &amp#27;[34mrows&amp#27;[0m &amp#27;[34monly&amp#27;[0m
+&amp#27;[35m[Hibernate]&amp#27;[0m 
+    &amp#27;[34mselect&amp#27;[0m
+        dw1_0.id,
+        dw1_0.archivedAt,
+        dw1_0.businessUnitCode,
+        dw1_0.capacity,
+        dw1_0.createdAt,
+        dw1_0.location,
+        dw1_0.stock,
+        dw1_0.version 
+    &amp#27;[34mfrom&amp#27;[0m
+        warehouse dw1_0 
+    &amp#27;[34mwhere&amp#27;[0m
+        dw1_0.businessUnitCode=? 
+    &amp#27;[34mfetch&amp#27;[0m
+        first ? &amp#27;[34mrows&amp#27;[0m &amp#27;[34monly&amp#27;[0m
+2026-03-30 19:51:19,515 DEBUG [org.hib.orm.results] (main) Extracted JDBC value [0] - [16]
+2026-03-30 19:51:19,515 DEBUG [org.hib.orm.res.loa.entity] (main) (EntityResultInitializer) Hydrated EntityKey (com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse(443742398031100)): 16
+2026-03-30 19:51:19,516 DEBUG [org.hib.orm.res.loa.entity] (main) (EntityResultInitializer) Created new entity instance [com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse(443742398031100)#16] : 1357054363
+2026-03-30 19:51:19,516 DEBUG [org.hib.orm.results] (main) Extracted JDBC value [1] - [null]
+2026-03-30 19:51:19,516 DEBUG [org.hib.orm.results] (main) Extracted JDBC value [2] - [REPLACE-VALIDATION]
+2026-03-30 19:51:19,517 DEBUG [org.hib.orm.results] (main) Extracted JDBC value [3] - [80]
+2026-03-30 19:51:19,517 DEBUG [org.hib.orm.results] (main) Extracted JDBC value [4] - [2026-03-30T19:51:19.504444]
+2026-03-30 19:51:19,517 DEBUG [org.hib.orm.results] (main) Extracted JDBC value [5] - [AMSTERDAM-001]
+2026-03-30 19:51:19,517 DEBUG [org.hib.orm.results] (main) Extracted JDBC value [6] - [40]
+2026-03-30 19:51:19,518 DEBUG [org.hib.orm.results] (main) Extracted JDBC value [7] - [0]
+2026-03-30 19:51:19,518 DEBUG [org.hib.orm.results] (main) Extracted JDBC value [7] - [0]
+2026-03-30 19:51:19,518 DEBUG [org.hib.orm.res.loa.entity] (main) (EntityResultInitializer) Done materializing entityInstance : com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse(443742398031100)#16
+2026-03-30 19:51:19,518 DEBUG [org.hib.orm.res.loading] (main) Calling top-level assembler (0 / 1) : org.hibernate.sql.results.graph.entity.internal.EntityAssembler@12f35f55
+2026-03-30 19:51:19,519 DEBUG [org.hib.orm.res.loa.entity] (main) (ENTITYRESULTINITIALIZER) Adding entityInstance to second-level cache: com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse(443742398031100)#16
+2026-03-30 19:51:19,519 DEBUG [org.hib.eve.int.AbstractFlushingEventListener] (main) Processing flush-time cascades
+2026-03-30 19:51:19,520 DEBUG [org.hib.eve.int.AbstractFlushingEventListener] (main) Dirty checking collections
+2026-03-30 19:51:19,520 DEBUG [org.hib.eve.int.AbstractFlushingEventListener] (main) Flushed: 0 insertions, 0 updates, 0 deletions to 1 objects
+2026-03-30 19:51:19,520 DEBUG [org.hib.eve.int.AbstractFlushingEventListener] (main) Flushed: 0 (re)creations, 0 updates, 0 removals to 0 collections
+2026-03-30 19:51:19,521 DEBUG [org.hib.int.uti.EntityPrinter] (main) Listing entities:
+2026-03-30 19:51:19,521 DEBUG [org.hib.int.uti.EntityPrinter] (main) com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse{archivedAt=null, createdAt=2026-03-30T19:51:19.504444, businessUnitCode=REPLACE-VALIDATION, location=AMSTERDAM-001, id=16, stock=40, version=0, capacity=80}
+2026-03-30 19:51:19,521 DEBUG [org.hib.eng.tra.int.TransactionImpl] (main) On TransactionImpl creation, JpaCompliance#isJpaTransactionComplianceEnabled == false
+2026-03-30 19:51:19,521 DEBUG [org.hib.res.jdb.int.LogicalConnectionManagedImpl] (main) Initiating JDBC connection release from beforeTransactionCompletion
+2026-03-30 19:51:19,522 DEBUG [org.hib.res.jdb.int.LogicalConnectionManagedImpl] (main) Initiating JDBC connection release from afterTransaction
+]]></system-out>
+  </testcase>
+  <testcase name="testCapacityAndStockValidations(InvalidReplaceScenario)[3]" classname="com.fulfilment.application.monolith.warehouses.domain.usecases.ReplaceWarehouseUseCaseTest" time="0.047">
+    <system-out><![CDATA[2026-03-30 19:51:19,526 DEBUG [org.hib.res.jdb.int.LogicalConnectionManagedImpl] (main) `hibernate.connection.provider_disables_autocommit` was enabled.  This setting should only be enabled when you are certain that the Connections given to Hibernate by the ConnectionProvider have auto-commit disabled.  Enabling this setting when the Connections do not have auto-commit disabled will lead to Hibernate executing SQL operations outside of any JDBC/SQL transaction.
+2026-03-30 19:51:19,526 DEBUG [org.hib.res.tra.bac.jta.int.JtaTransactionCoordinatorImpl] (main) Hibernate RegisteredSynchronization successfully registered with JTA platform
+2026-03-30 19:51:19,528 DEBUG [org.hib.cac.int.TimestampsCacheEnabledImpl] (main) Pre-invalidating space [warehouse], timestamp: 1774880539528
+2026-03-30 19:51:19,528 DEBUG [org.hib.orm.sql.ast.create] (main) Created new SQL alias : dw1_0
+2026-03-30 19:51:19,529 DEBUG [org.hib.orm.sql.ast.create] (main) Registration of TableGroup [StandardTableGroup(com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse(443742242085000))] with identifierForTableGroup [com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse] for NavigablePath [com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse] 
+2026-03-30 19:51:19,529 DEBUG [org.hib.SQL] (main) 
+    &amp#27;[34mdelete&amp#27;[0m 
+    &amp#27;[34mfrom&amp#27;[0m
+        warehouse dw1_0
+&amp#27;[35m[Hibernate]&amp#27;[0m 
+    &amp#27;[34mdelete&amp#27;[0m 
+    &amp#27;[34mfrom&amp#27;[0m
+        warehouse dw1_0
+2026-03-30 19:51:19,530 DEBUG [org.hib.eng.tra.int.TransactionImpl] (main) On TransactionImpl creation, JpaCompliance#isJpaTransactionComplianceEnabled == false
+2026-03-30 19:51:19,530 DEBUG [org.hib.res.jdb.int.LogicalConnectionManagedImpl] (main) Initiating JDBC connection release from beforeTransactionCompletion
+2026-03-30 19:51:19,531 DEBUG [org.hib.res.jdb.int.LogicalConnectionManagedImpl] (main) Initiating JDBC connection release from afterTransaction
+2026-03-30 19:51:19,531 DEBUG [org.hib.cac.int.TimestampsCacheEnabledImpl] (main) Invalidating space [warehouse], timestamp: 1774880479531
+2026-03-30 19:51:19,533 DEBUG [org.hib.res.jdb.int.LogicalConnectionManagedImpl] (main) `hibernate.connection.provider_disables_autocommit` was enabled.  This setting should only be enabled when you are certain that the Connections given to Hibernate by the ConnectionProvider have auto-commit disabled.  Enabling this setting when the Connections do not have auto-commit disabled will lead to Hibernate executing SQL operations outside of any JDBC/SQL transaction.
+2026-03-30 19:51:19,534 DEBUG [org.hib.res.tra.bac.jta.int.JtaTransactionCoordinatorImpl] (main) Hibernate RegisteredSynchronization successfully registered with JTA platform
+2026-03-30 19:51:19,534 DEBUG [org.hib.eve.int.AbstractSaveEventListener] (main) Generated identifier: 17, using strategy: org.hibernate.id.enhanced.SequenceStyleGenerator
+2026-03-30 19:51:19,536 DEBUG [org.hib.eve.int.AbstractFlushingEventListener] (main) Processing flush-time cascades
+2026-03-30 19:51:19,536 DEBUG [org.hib.eve.int.AbstractFlushingEventListener] (main) Dirty checking collections
+2026-03-30 19:51:19,537 DEBUG [org.hib.eve.int.AbstractFlushingEventListener] (main) Flushed: 1 insertions, 0 updates, 0 deletions to 1 objects
+2026-03-30 19:51:19,537 DEBUG [org.hib.eve.int.AbstractFlushingEventListener] (main) Flushed: 0 (re)creations, 0 updates, 0 removals to 0 collections
+2026-03-30 19:51:19,538 DEBUG [org.hib.int.uti.EntityPrinter] (main) Listing entities:
+2026-03-30 19:51:19,538 DEBUG [org.hib.int.uti.EntityPrinter] (main) com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse{archivedAt=null, createdAt=2026-03-30T19:51:19.532446500, businessUnitCode=REPLACE-VALIDATION, location=AMSTERDAM-001, id=17, stock=40, version=0, capacity=80}
+2026-03-30 19:51:19,539 DEBUG [org.hib.SQL] (main) 
+    &amp#27;[34minsert&amp#27;[0m 
+    &amp#27;[34minto&amp#27;[0m
+        warehouse
+        (archivedAt, businessUnitCode, capacity, createdAt, location, stock, version, id) 
+    &amp#27;[34mvalues&amp#27;[0m
+        (?, ?, ?, ?, ?, ?, ?, ?)
+&amp#27;[35m[Hibernate]&amp#27;[0m 
+    &amp#27;[34minsert&amp#27;[0m 
+    &amp#27;[34minto&amp#27;[0m
+        warehouse
+        (archivedAt, businessUnitCode, capacity, createdAt, location, stock, version, id) 
+    &amp#27;[34mvalues&amp#27;[0m
+        (?, ?, ?, ?, ?, ?, ?, ?)
+2026-03-30 19:51:19,541 DEBUG [org.hib.cac.int.TimestampsCacheEnabledImpl] (main) Pre-invalidating space [warehouse], timestamp: 1774880539541
+2026-03-30 19:51:19,541 DEBUG [org.hib.eng.tra.int.TransactionImpl] (main) On TransactionImpl creation, JpaCompliance#isJpaTransactionComplianceEnabled == false
+2026-03-30 19:51:19,542 DEBUG [org.hib.res.jdb.int.LogicalConnectionManagedImpl] (main) Initiating JDBC connection release from beforeTransactionCompletion
+2026-03-30 19:51:19,543 DEBUG [org.hib.res.tra.int.SynchronizationRegistryStandardImpl] (main) Clearing local Synchronizations
+2026-03-30 19:51:19,544 DEBUG [org.hib.res.jdb.int.LogicalConnectionManagedImpl] (main) Initiating JDBC connection release from afterTransaction
+2026-03-30 19:51:19,544 DEBUG [org.hib.cac.int.TimestampsCacheEnabledImpl] (main) Invalidating space [warehouse], timestamp: 1774880479544
+2026-03-30 19:51:19,545 DEBUG [org.hib.res.jdb.int.LogicalConnectionManagedImpl] (main) `hibernate.connection.provider_disables_autocommit` was enabled.  This setting should only be enabled when you are certain that the Connections given to Hibernate by the ConnectionProvider have auto-commit disabled.  Enabling this setting when the Connections do not have auto-commit disabled will lead to Hibernate executing SQL operations outside of any JDBC/SQL transaction.
+2026-03-30 19:51:19,545 DEBUG [org.hib.res.tra.bac.jta.int.JtaTransactionCoordinatorImpl] (main) Hibernate RegisteredSynchronization successfully registered with JTA platform
+2026-03-30 19:51:19,547 DEBUG [org.hib.orm.sql.exec] (main) Skipping reading Query result cache data: cache-enabled = true, cache-mode = NORMAL
+2026-03-30 19:51:19,548 DEBUG [org.hib.orm.results] (main) Initializer list:
+	  com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse(443742398031100) -> EntityResultInitializer(com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse(443742398031100))@1361240126 (SingleTableEntityPersister(com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse))
+
+2026-03-30 19:51:19,549 DEBUG [org.hib.SQL] (main) 
+    &amp#27;[34mselect&amp#27;[0m
+        dw1_0.id,
+        dw1_0.archivedAt,
+        dw1_0.businessUnitCode,
+        dw1_0.capacity,
+        dw1_0.createdAt,
+        dw1_0.location,
+        dw1_0.stock,
+        dw1_0.version 
+    &amp#27;[34mfrom&amp#27;[0m
+        warehouse dw1_0 
+    &amp#27;[34mwhere&amp#27;[0m
+        dw1_0.businessUnitCode=? 
+    &amp#27;[34mfetch&amp#27;[0m
+        first ? &amp#27;[34mrows&amp#27;[0m &amp#27;[34monly&amp#27;[0m
+&amp#27;[35m[Hibernate]&amp#27;[0m 
+    &amp#27;[34mselect&amp#27;[0m
+        dw1_0.id,
+        dw1_0.archivedAt,
+        dw1_0.businessUnitCode,
+        dw1_0.capacity,
+        dw1_0.createdAt,
+        dw1_0.location,
+        dw1_0.stock,
+        dw1_0.version 
+    &amp#27;[34mfrom&amp#27;[0m
+        warehouse dw1_0 
+    &amp#27;[34mwhere&amp#27;[0m
+        dw1_0.businessUnitCode=? 
+    &amp#27;[34mfetch&amp#27;[0m
+        first ? &amp#27;[34mrows&amp#27;[0m &amp#27;[34monly&amp#27;[0m
+2026-03-30 19:51:19,551 DEBUG [org.hib.orm.results] (main) Extracted JDBC value [0] - [17]
+2026-03-30 19:51:19,552 DEBUG [org.hib.orm.res.loa.entity] (main) (EntityResultInitializer) Hydrated EntityKey (com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse(443742398031100)): 17
+2026-03-30 19:51:19,553 DEBUG [org.hib.orm.res.loa.entity] (main) (EntityResultInitializer) Created new entity instance [com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse(443742398031100)#17] : 2072038471
+2026-03-30 19:51:19,554 DEBUG [org.hib.orm.results] (main) Extracted JDBC value [1] - [null]
+2026-03-30 19:51:19,554 DEBUG [org.hib.orm.results] (main) Extracted JDBC value [2] - [REPLACE-VALIDATION]
+2026-03-30 19:51:19,555 DEBUG [org.hib.orm.results] (main) Extracted JDBC value [3] - [80]
+2026-03-30 19:51:19,555 DEBUG [org.hib.orm.results] (main) Extracted JDBC value [4] - [2026-03-30T19:51:19.532447]
+2026-03-30 19:51:19,556 DEBUG [org.hib.orm.results] (main) Extracted JDBC value [5] - [AMSTERDAM-001]
+2026-03-30 19:51:19,556 DEBUG [org.hib.orm.results] (main) Extracted JDBC value [6] - [40]
+2026-03-30 19:51:19,557 DEBUG [org.hib.orm.results] (main) Extracted JDBC value [7] - [0]
+2026-03-30 19:51:19,558 DEBUG [org.hib.orm.results] (main) Extracted JDBC value [7] - [0]
+2026-03-30 19:51:19,558 DEBUG [org.hib.orm.res.loa.entity] (main) (EntityResultInitializer) Done materializing entityInstance : com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse(443742398031100)#17
+2026-03-30 19:51:19,559 DEBUG [org.hib.orm.res.loading] (main) Calling top-level assembler (0 / 1) : org.hibernate.sql.results.graph.entity.internal.EntityAssembler@799cb334
+2026-03-30 19:51:19,559 DEBUG [org.hib.orm.res.loa.entity] (main) (ENTITYRESULTINITIALIZER) Adding entityInstance to second-level cache: com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse(443742398031100)#17
+2026-03-30 19:51:19,563 DEBUG [org.hib.eve.int.AbstractFlushingEventListener] (main) Processing flush-time cascades
+2026-03-30 19:51:19,564 DEBUG [org.hib.eve.int.AbstractFlushingEventListener] (main) Dirty checking collections
+2026-03-30 19:51:19,565 DEBUG [org.hib.eve.int.AbstractFlushingEventListener] (main) Flushed: 0 insertions, 0 updates, 0 deletions to 1 objects
+2026-03-30 19:51:19,566 DEBUG [org.hib.eve.int.AbstractFlushingEventListener] (main) Flushed: 0 (re)creations, 0 updates, 0 removals to 0 collections
+2026-03-30 19:51:19,566 DEBUG [org.hib.int.uti.EntityPrinter] (main) Listing entities:
+2026-03-30 19:51:19,567 DEBUG [org.hib.int.uti.EntityPrinter] (main) com.fulfilment.application.monolith.warehouses.adapters.database.DbWarehouse{archivedAt=null, createdAt=2026-03-30T19:51:19.532447, businessUnitCode=REPLACE-VALIDATION, location=AMSTERDAM-001, id=17, stock=40, version=0, capacity=80}
+2026-03-30 19:51:19,568 DEBUG [org.hib.eng.tra.int.TransactionImpl] (main) On TransactionImpl creation, JpaCompliance#isJpaTransactionComplianceEnabled == false
+2026-03-30 19:51:19,568 DEBUG [org.hib.res.jdb.int.LogicalConnectionManagedImpl] (main) Initiating JDBC connection release from beforeTransactionCompletion
+2026-03-30 19:51:19,569 DEBUG [org.hib.res.jdb.int.LogicalConnectionManagedImpl] (main) Initiating JDBC connection release from afterTransaction
+]]></system-out>
+  </testcase>
+</testsuite>
